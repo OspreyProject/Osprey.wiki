@@ -8,7 +8,7 @@ By default, Osprey has these seven protection API providers:
 * [TOTAL WebShield](https://dashboard.totalwebshield.com/products/totalwebshield)
 * [G DATA WebProtection](https://gdata.de/help/en/consumer/FAQ/webProtectionWinFAQ)
 
-This is the list of providers that will not be added:
+After testing, this is the list of providers that will not be added:
 
 * [Comodo Online Security Pro](https://chromewebstore.google.com/detail/online-security-pro/ffjgpapimgnmibnacmeilgjefnoofefp)
 * [Malwarebytes Browser Guard](https://chromewebstore.google.com/detail/malwarebytes-browser-guar/ihcjicgdanjaechkgeegckofjjedodee)
@@ -40,4 +40,4 @@ There could be multiple reasons for this:
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
 
-If you're thinking of asking for one of these to be added, don't bother. They've been tried and tested.
+If you're thinking of asking for one of these to be added, don't bother.
