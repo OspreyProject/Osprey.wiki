@@ -26,6 +26,11 @@ This is the list of providers that will not be added:
 * [SpyHunter Web Security](https://chromewebstore.google.com/detail/spyhunter%C2%AE-web-security/kheeipganhdcpkecibbpgggianpodhkc)
 * [BrowserGuard Anti-Phishing](https://chromewebstore.google.com/detail/anti-phising-safer-browsi/jkokgpghakemlglpcdajghjjgliaamgc)
 * [RemindSecure Anti-Phishing](https://chromewebstore.google.com/detail/remindsecure-anti-phishin/efgndglekfjaibjjfhinljllmfloneeh)
+* [SafeToOpen Online Security](https://chromewebstore.google.com/detail/safetoopen-online-securit/ekfkopmgnijagfmjgcjkbffcnmggekec)
+* [Trend Micro ID Protection](https://chromewebstore.google.com/detail/trend-micro-id-protection/imhhfjfjfhjjjgaedcanngoffjmcblgi)
+* [FDev Security](https://chromewebstore.google.com/detail/fdev-security/aehklbpkgdnlphgdbjgmlinnlmonpbcn)
+* [ESET Browser Privacy & Security](https://chromewebstore.google.com/detail/eset-browser-privacy-secu/oombnmpbbhbakfpfgdflaajkhicgfaam)
+* [Webroot Web Threat Shield](https://chromewebstore.google.com/detail/web-threat-shield/kjeghcllfecehndceplomkocgfbklffd)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
