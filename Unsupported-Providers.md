@@ -19,6 +19,7 @@ This is the list of providers that will not be added:
 * [Mozo Online Security](https://chromewebstore.google.com/detail/online-security/llbcnfanfmjhpedaedhbcnpgeepdnnok)
 * [Browsing Protection by F-Secure](https://microsoftedge.microsoft.com/addons/detail/browsing-protection-by-f/cpikpibllpjmpnchjajlibnmmomnnhnm)
 * [360 Internet Protection](https://chromewebstore.google.com/detail/360-internet-protection/glcimepnljoholdmjchkloafkggfoijh)
+* [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
