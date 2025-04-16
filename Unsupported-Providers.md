@@ -32,6 +32,7 @@ After testing, this is the list of providers that will not be added:
 * [ESET Browser Privacy & Security](https://chromewebstore.google.com/detail/eset-browser-privacy-secu/oombnmpbbhbakfpfgdflaajkhicgfaam)
 * [Webroot Web Threat Shield](https://chromewebstore.google.com/detail/web-threat-shield/kjeghcllfecehndceplomkocgfbklffd)
 * [Kaspersky Web Protection](https://addons.mozilla.org/en-US/firefox/addon/kaspersky-protection-2021)
+* [Google Safe Browsing](https://safebrowsing.google.com)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
