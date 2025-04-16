@@ -20,6 +20,12 @@ This is the list of providers that will not be added:
 * [Browsing Protection by F-Secure](https://microsoftedge.microsoft.com/addons/detail/browsing-protection-by-f/cpikpibllpjmpnchjajlibnmmomnnhnm)
 * [360 Internet Protection](https://chromewebstore.google.com/detail/360-internet-protection/glcimepnljoholdmjchkloafkggfoijh)
 * [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
+* [Guardio Protection](https://chromewebstore.google.com/detail/guardio-protection-for-ch/gjfpmkejnolcfklaaddjnckanhhgegla)
+* [WOT: Website Security](https://chromewebstore.google.com/detail/wot-website-security-safe/bhmmomiinigofkjcapegjjndpbikblnp)
+* [WebDefender: Privacy Protection](https://chromewebstore.google.com/detail/webdefender-antivirus-pri/hlcgjogehgfjdkkdpnhnlmhnmacaemle)
+* [SpyHunter Web Security](https://chromewebstore.google.com/detail/spyhunter%C2%AE-web-security/kheeipganhdcpkecibbpgggianpodhkc)
+* [BrowserGuard Anti-Phishing](https://chromewebstore.google.com/detail/anti-phising-safer-browsi/jkokgpghakemlglpcdajghjjgliaamgc)
+* [RemindSecure Anti-Phishing](https://chromewebstore.google.com/detail/remindsecure-anti-phishin/efgndglekfjaibjjfhinljllmfloneeh)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
@@ -27,3 +33,5 @@ There could be multiple reasons for this:
 3. The provider's API requires an account or authentication headers.
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
+
+If you're asking for one of these to be added, don't bother.
