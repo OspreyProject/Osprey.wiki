@@ -34,4 +34,4 @@ There could be multiple reasons for this:
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
 
-If you're asking for one of these to be added, don't bother.
+If you're thinking of asking for one of these to be added, don't bother.
