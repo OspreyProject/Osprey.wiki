@@ -1,7 +1,7 @@
 If you accidentally clicked 'Continue anyway' or 'Add hostname to allowlist' on a link and want to modify it, or clear the allowlist/cache entirely, here's how.
 
-### Chrome
-1. Open `chrome://extensions` and turn on Developer mode.
+### Chrome/Edge
+1. Open `chrome://extensions` or `edge://extensions` and turn on Developer mode.
 2. Open Osprey's settings and click `service worker` under `Inspect views`.
 3. Go to the `Application` tab. From there, click `Extension storage` and then `Local`.
 4. You should see two keys: `Settings` and `allowedCache`, which is the cache we want to modify.
