@@ -16,8 +16,4 @@ If you accidentally clicked 'Continue anyway' or 'Add hostname to allowlist' on 
 ### Firefox
 1. TBD
 
-The reason why I don't plan on making a page to edit the cache is that the cache is *long.*
-
-Just remember that if you click 'Continue anyway' on a blocked page, the URL will be added to the cache and ignored for 24 hours.
-
-You are actively telling Osprey that it got it wrong, and that the page isn't malicious, and shouldn't be blocked anymore by continuing.
+The reason why I don't plan on making a page to edit the cache is that the cache is *long.* Just remember that if you click 'Continue anyway' on a blocked page, the URL will be added to the cache and ignored for 24 hours. You are actively telling Osprey that it got it wrong, and that the page isn't malicious, and shouldn't be blocked anymore by continuing.
