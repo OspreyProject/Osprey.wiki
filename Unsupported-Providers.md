@@ -1,12 +1,19 @@
-By default, Osprey has these seven protection API providers:
+Osprey has these protection API providers enabled by default:
 
-* [Microsoft SmartScreen](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen)
-* [Symantec Browser Protection](https://chromewebstore.google.com/detail/symantec-browser-protecti/hielpjjagjimpgppnopiibaefhfpbpfn)
-* [Emsisoft Web Protection](https://emsisoft.com/en/help/1636/web-protection)
-* [Bitdefender TrafficLight](https://bitdefender.com/en-us/consumer/trafficlight)
-* [Norton SafeWeb](https://safeweb.norton.com/)
-* [TOTAL WebShield](https://dashboard.totalwebshield.com/products/totalwebshield)
-* [G DATA WebProtection](https://gdata.de/help/en/consumer/FAQ/webProtectionWinFAQ)
+- [Microsoft SmartScreen](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen)
+- [Symantec Browser Protection](https://chromewebstore.google.com/detail/symantec-browser-protecti/hielpjjagjimpgppnopiibaefhfpbpfn)
+- [Emsisoft Web Protection](https://emsisoft.com/en/help/1636/web-protection)
+- [Bitdefender TrafficLight](https://bitdefender.com/en-us/consumer/trafficlight)
+- [Norton SafeWeb](https://safeweb.norton.com)
+- [TOTAL WebShield](https://dashboard.totalwebshield.com/products/totalwebshield)
+- [G DATA WebProtection](https://gdata.de/help/en/consumer/FAQ/webProtectionWinFAQ)
+- [Cloudflare Security DNS](https://blog.cloudflare.com/introducing-1-1-1-1-for-families/#two-flavors-1-1-1-2-no-malware-1-1-1-3-no-malware-or-adult-content)
+- [Quad9 Security DNS](https://quad9.net)
+- [DNS0.eu Security DNS](https://dns0.eu/zero)
+- [Control D Security DNS](https://controld.com/free-dns)
+- [CleanBrowsing Security DNS](https://cleanbrowsing.org/filters/#step3)
+- [OpenDNS Security DNS](https://opendns.com) (version 1.1.0)
+- [AdGuard Security DNS](https://adguard-dns.io/en/public-dns.html) (version 1.1.0)
 
 After testing, this is the list of providers that will not be added:
 
