@@ -26,6 +26,7 @@ After review, this is the list of providers that will not be added:
 * [Kaspersky Web Protection](https://addons.mozilla.org/en-US/firefox/addon/kaspersky-protection-2021)
 * [Google Safe Browsing](https://safebrowsing.google.com)
 * [Cisco Umbrella DNS](https://umbrella.cisco.com)
+* [OpenDNS Security DNS](https://opendns.com)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
@@ -34,5 +35,6 @@ There could be multiple reasons for this:
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
 6. The provider offers a similarly effective API.
+7. The provider's API collects and stores query logs.
 
 If you're thinking of asking for one of these to be added, don't bother.
