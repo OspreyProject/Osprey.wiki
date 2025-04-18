@@ -35,6 +35,7 @@ After testing, this is the list of providers that will not be added:
 * [Google Safe Browsing](https://safebrowsing.google.com)
 * [OpenDNS Standard DNS](https://www.opendns.com/home-internet-security)
 * [AdGuard Standard DNS](https://adguard-dns.io/en/public-dns.html)
+* [Cisco Umbrella DNS](https://umbrella.cisco.com)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
