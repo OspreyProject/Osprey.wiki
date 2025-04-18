@@ -8,7 +8,7 @@ If you accidentally clicked 'Continue anyway' or 'Add hostname to allowlist' on 
 5. You can delete the entire cache by right-clicking it and clicking `Delete`.
 6. You can edit the values by right-clicking the values, clicking `Edit "Value"`, and copying the list.
    - If you decide to edit it, I recommend using a [JSON beautifier](https://jsonformatter.org/) to make it more readable.
-   - After editing the list, copy and paste it back into place. The cache will now be up-to-date.
+   - After editing the list, copy and paste it back into place. Make sure to reload the extension.
 
 ### Firefox
 1. Open `about:addons`, click the gear, and select `Debug Add-ons`.
@@ -18,6 +18,6 @@ If you accidentally clicked 'Continue anyway' or 'Add hostname to allowlist' on 
 5. You can delete the entire cache by right-clicking it and clicking `Delete "allowedCache"`.
 6. You can edit the values by double-clicking the values and copying the list.
    - If you decide to edit it, I recommend using a [JSON beautifier](https://jsonformatter.org/) to make it more readable.
-   - After editing the list, copy and paste it back into place. The cache will now be up-to-date.
+   - After editing the list, copy and paste it back into place. Make sure to reload the extension.
 
 The reason why I don't plan on making a page to edit the cache is that the cache is *long.* Just remember that if you click 'Continue anyway' on a blocked page, the URL will be added to the cache and ignored for 24 hours. You are actively telling Osprey that it got it wrong, and that the page isn't malicious, and shouldn't be blocked anymore by continuing.
