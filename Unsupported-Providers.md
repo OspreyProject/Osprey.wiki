@@ -38,9 +38,10 @@ After testing, this is the list of providers that will not be added:
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
-2. The provider is untrustworthy or low quality.
+2. The provider is untrustworthy or of low quality.
 3. The provider's API requires an account or authentication headers.
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
+6. The provider offers a similarly effective API.
 
 If you're thinking of asking for one of these to be added, don't bother.
