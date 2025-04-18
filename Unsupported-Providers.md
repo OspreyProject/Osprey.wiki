@@ -27,6 +27,8 @@ After review, this is the list of providers that will not be added:
 * [Google Safe Browsing](https://safebrowsing.google.com)
 * [Cisco Umbrella DNS](https://umbrella.cisco.com)
 * [OpenDNS Security DNS](https://opendns.com)
+* [CRDF Threat Center](https://threatcenter.crdf.fr)
+* [Hagezi DNS Blocklists](https://github.com/hagezi/dns-blocklists)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
