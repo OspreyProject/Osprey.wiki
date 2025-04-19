@@ -1,4 +1,4 @@
-If you want to turn off the notifications in Osprey (or turn them back on), it's easy.
+If you want to turn off the notifications in Osprey (or turn them back on), here's how:
 
 1. Right-click Osprey's icon in your extension toolbar.
 2. Click the 'Enable notifications' setting in the context menu.
