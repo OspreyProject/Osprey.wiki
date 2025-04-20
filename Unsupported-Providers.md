@@ -32,6 +32,8 @@ After review, this is the list of providers that will not be added:
 * [TOTAL WebShield](https://totalwebshield.com)
 * [Control D Security DNS](https://controld.com/free-dns)
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
+* [Yandex Security DNS](https://dns.yandex.com)
+* [Fake-Shop Detector](https://fakeshop.at/en)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
