@@ -1,4 +1,11 @@
-If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website' on a link and want to modify it or clear the allowed websites cache entirely, here's how:
+If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website' on a link and want to clear the list of allowed websites, here's how:
+
+1. Right-click Osprey's icon in your extension toolbar.
+2. Click the 'Clear list of allowed sites' setting in the context menu.
+
+   ![image](https://github.com/user-attachments/assets/fba493e9-1c94-40f0-95ba-c5b69e57bed9)
+
+If you want to modify the list directly in the extension's local storage cache, here's how:
 
 ### Chrome/Edge
 1. Open `chrome://extensions` or `edge://extensions` and turn on Developer mode.
