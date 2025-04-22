@@ -1,4 +1,4 @@
-If you want to hide the 'Add hostname to allowlist' and 'Continue anyway' buttons in Osprey (or turn them back on), here's how:
+If you want to hide the 'Temporarily allow this website' and 'Continue anyway' buttons in Osprey (or turn them back on), here's how:
 
 1. Right-click Osprey's icon in your extension toolbar.
 2. Click the 'Hide continue buttons' setting in the context menu.
