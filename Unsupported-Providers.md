@@ -35,6 +35,7 @@ After review, this is the list of providers that will not be added:
 * [Yandex Security DNS](https://dns.yandex.com)
 * [Fake-Shop Detector](https://fakeshop.at/en)
 * [Mnemonic Secure DNS](https://mnemonic.io/solutions/secure-dns)
+* [Harmony Web Protection](https://chromewebstore.google.com/detail/harmony-web-protection-ad/deakbjemijlmlcehdgejmdpekkceodmk)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
