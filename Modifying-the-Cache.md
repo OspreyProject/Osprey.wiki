@@ -1,6 +1,4 @@
-If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website' on a link and want to modify it or clear the cache entirely, here's how.
-
-_(The terms cache and allowed websites are interchangeable, so if you see them, know they mean the same thing.)_
+If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website' on a link and want to modify it or clear the allowed websites cache entirely, here's how:
 
 ### Chrome/Edge
 1. Open `chrome://extensions` or `edge://extensions` and turn on Developer mode.
@@ -22,4 +20,4 @@ _(The terms cache and allowed websites are interchangeable, so if you see them, 
    - If you decide to edit it, I recommend using a [JSON beautifier](https://jsonformatter.org/) to make it more readable.
    - After editing the list, copy and paste it back into place. Make sure to reload the extension.
 
-The reason why I don't plan on making a page to edit the cache is that the cache is *long.* Just remember that if you click 'Continue anyway' on a blocked page, the URL will be added to the cache and ignored for 24 hours. You are actively telling Osprey that it got it wrong, and that the page isn't malicious, and shouldn't be blocked anymore by continuing.
+The reason I don't plan on creating a page to edit the allowed websites cache is that the cache is *long.* Please note that if you click 'Continue anyway' on a blocked page, the URL will be added to that specific provider's cache and remain ignored for 24 hours. Also note that if you click 'Temporarily allow this website', the URL will be added to **every** provider's cache and remain ignored for 24 hours. You are actively telling Osprey that it got it wrong, and that the page isn't malicious, and should no longer be blocked by continuing.
