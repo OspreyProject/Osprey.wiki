@@ -36,6 +36,10 @@ After review, this is the list of providers that will not be added:
 * [Fake-Shop Detector](https://fakeshop.at/en)
 * [Mnemonic Secure DNS](https://mnemonic.io/solutions/secure-dns)
 * [Harmony Web Protection](https://chromewebstore.google.com/detail/harmony-web-protection-ad/deakbjemijlmlcehdgejmdpekkceodmk)
+* [MalwareURL Safe Browsing](https://chromewebstore.google.com/detail/malwareurl-safe-browsing/lajphkkjljibbnoloaifdcglhkjmpnnk)
+* [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
+* [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
+* [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
