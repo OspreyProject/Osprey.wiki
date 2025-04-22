@@ -1,6 +1,10 @@
 To keep Osprey up to date, I regularly test new extensions and APIs to determine if they can be integrated into the extension.
 
-After review, this is the list of providers that absolutely will not be added:
+This is the list of providers that could potentially be added:
+
+* [MalwareURL Safe Browsing](https://chromewebstore.google.com/detail/malwareurl-safe-browsing/lajphkkjljibbnoloaifdcglhkjmpnnk)
+
+This is the list of providers that absolutely will **not** be added:
 
 * [Comodo Online Security Pro](https://chromewebstore.google.com/detail/online-security-pro/ffjgpapimgnmibnacmeilgjefnoofefp)
 * [Malwarebytes Browser Guard](https://chromewebstore.google.com/detail/malwarebytes-browser-guar/ihcjicgdanjaechkgeegckofjjedodee)
@@ -39,10 +43,6 @@ After review, this is the list of providers that absolutely will not be added:
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
 * [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
 * [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
-
-These are providers that are compatible and could potentially be added:
-
-* [MalwareURL Safe Browsing](https://chromewebstore.google.com/detail/malwareurl-safe-browsing/lajphkkjljibbnoloaifdcglhkjmpnnk)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
