@@ -83,4 +83,4 @@ TODO: Finish and validate this on a Mac installation.
 2. Create a folder named `distribution` if it doesn't already exist.
 3. Create a text file titled `policies.json` and place it into the `distribution` folder.
 
-TODO: Finish and validate this on a Mac installation.
+TODO: Finish and validate this on a Linux installation.
