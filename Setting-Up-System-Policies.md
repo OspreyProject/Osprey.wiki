@@ -53,7 +53,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
     "3rdparty": {
       "Extensions": {
         "osprey@foulest.net": {
-	      "adminSettings": {
+          "adminSettings": {
             "DisableNotifications": true,
             "DisableContextMenu": false,
             "HideContinueButtons": true,
@@ -62,7 +62,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "DisableClearAllowedSites": false,
             "IgnoreFrameNavigation": true,
             "CacheExpirationSeconds": 86400,
-	      }
+          }
         }
       }
     }
