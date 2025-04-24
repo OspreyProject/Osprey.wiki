@@ -45,7 +45,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 1. Navigate to the directory where Firefox is installed in your File Explorer.
 2. Create a folder named `distribution` if it doesn't already exist.
 3. Create a text file titled `policies.json` and place it into the `distribution` folder.
-4. Modify the template below to your liking, and save the file.
+4. Modify the template below to your liking, and save the file. Ensure that you validate it using https://jsonlint.com.
 
 ```
 {
@@ -61,7 +61,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "LockProtectionOptions": true/false,
             "DisableClearAllowedSites": true/false,
             "IgnoreFrameNavigation": true/false,
-            "CacheExpirationSeconds": 60 - 2592000 (default is 86400),
+            "CacheExpirationSeconds": 60 - 2592000 (default is 86400)
           }
         }
       }
@@ -76,7 +76,11 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 2. Create a folder named `distribution` if it doesn't already exist.
 3. Create a text file titled `policies.json` and place it into the `distribution` folder.
 
+TODO: Finish and validate this on a Mac installation.
+
 ### Linux (policies.json)
 1. Navigate to the directory where Firefox is installed in your File Explorer.
 2. Create a folder named `distribution` if it doesn't already exist.
 3. Create a text file titled `policies.json` and place it into the `distribution` folder.
+
+TODO: Finish and validate this on a Mac installation.
