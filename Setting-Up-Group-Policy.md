@@ -14,6 +14,16 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 ### Firefox
 ...
 
+## Windows (Group Policy)
+### Chrome
+...
+
+### Edge
+...
+
+### Firefox
+...
+
 ## Mac
 ### Chrome
 ...
