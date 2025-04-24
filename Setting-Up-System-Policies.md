@@ -38,8 +38,40 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 ### Windows (Group Policy)
 ...
 
-### Mac
-...
+### Windows (policies.json)
 
-### Linux
-...
+> Note: This method will not work if Firefox is already being managed using Group Policy.
+
+1. Navigate to the directory where Firefox is installed in your File Explorer.
+2. Create a folder named `distribution` if it doesn't already exist.
+3. Create a text file titled `policies.json` and place it into the `distribution` folder.
+4. Modify the template below to your liking, and save the file.
+
+```
+{
+  "policies": {
+  "ExtensionSettings": {
+    "osprey@foulest.net": {
+      "DisableNotifications": true/false,
+      "DisableContextMenu": true/false,
+      "HideContinueButtons": true/false,
+      "HideReportButton": true/false,
+      "LockProtectionOptions": true/false,
+      "DisableClearAllowedSites": true/false,
+      "IgnoreFrameNavigation": true/false,
+      "CacheExpirationSeconds": 60 - 2592000 (default is 86400),
+    }
+  }
+}
+```
+
+### Mac (policies.json)
+
+1. Navigate to the `Firefox.app/Contents/Resources` directory.
+2. Create a folder named `distribution` if it doesn't already exist.
+3. Create a text file titled `policies.json` and place it into the `distribution` folder.
+
+### Linux (policies.json)
+1. Navigate to the directory where Firefox is installed in your File Explorer.
+2. Create a folder named `distribution` if it doesn't already exist.
+3. Create a text file titled `policies.json` and place it into the `distribution` folder.
