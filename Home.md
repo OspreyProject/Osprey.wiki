@@ -16,4 +16,5 @@ Check these pages before asking a question. Your answer might be in here!
 #### Frequently Asked Questions
 
 **Q: What do I do when I get a false positive?**
+
 A: Use the 'Report this website as safe' button and click either 'Continue anyway' or 'Temporarily allow this website'. If the false positive still occurs, disable the offending protection provider in the settings.
