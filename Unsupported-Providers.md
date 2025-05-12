@@ -1,9 +1,5 @@
 To keep Osprey up to date, I regularly test new extensions and APIs to determine if they can be integrated into the extension.
 
-This is the list of providers that could potentially be added:
-
-* [MalwareURL Safe Browsing](https://chromewebstore.google.com/detail/malwareurl-safe-browsing/lajphkkjljibbnoloaifdcglhkjmpnnk)
-
 This is the list of providers that absolutely will **not** be added:
 
 * [Comodo Online Security Pro](https://chromewebstore.google.com/detail/online-security-pro/ffjgpapimgnmibnacmeilgjefnoofefp)
@@ -34,7 +30,6 @@ This is the list of providers that absolutely will **not** be added:
 * [CRDF Threat Center](https://threatcenter.crdf.fr)
 * [Hagezi DNS Blocklists](https://github.com/hagezi/dns-blocklists)
 * [TOTAL WebShield](https://totalwebshield.com)
-* [Control D Security DNS](https://controld.com/free-dns)
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
 * [Yandex Security DNS](https://dns.yandex.com)
 * [Fake-Shop Detector](https://fakeshop.at/en)
