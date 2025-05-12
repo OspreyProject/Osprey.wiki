@@ -38,6 +38,7 @@ This is the list of providers that absolutely will **not** be added:
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
 * [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
 * [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
+* [ScamAdviser](https://scamadviser.com)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
