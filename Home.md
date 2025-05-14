@@ -18,3 +18,11 @@ Check these pages before asking a question. Your answer might be in here!
 **Q: What do I do when I get a false positive?**
 
 A: Use the 'Report this website as safe' button and click either 'Continue anyway' or 'Temporarily allow this website'. If the false positive still occurs, disable the offending protection provider in the settings.
+
+**Q: Do Emsisoft, G DATA, and Bitdefender use the same engine?**
+
+A: Not for web browsing! They have entirely different detections, databases, and APIs from each other. While they all may use Bitdefender's real-time detections for files, their web protection databases couldn't be more different.
+
+**Q: Does enabling more protection options slow down browsing?**
+
+A: No, it doesn't! Osprey is asynchronous, meaning it doesn't hold your web pages while waiting for responses from the enabled protection option providers. It runs everything in the background, so you shouldn't notice any slowdowns.
