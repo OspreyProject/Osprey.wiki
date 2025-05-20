@@ -3,6 +3,6 @@ By default, Osprey ignores frame navigations when you browse the web due to fals
 If you want to disable ignoring frame navigation and have Osprey check every URL loaded by a website, here's how:
 
 1. Right-click Osprey's icon in your extension toolbar.
-2. Click the 'Ignore frame navigation' setting in the context menu.
+2. Click the `Ignore frame navigation` setting in the context menu.
 
 You can test frame navigations being detected by visiting [this test page](https://demo.smartscreen.msft.net/other/exploit_frame.html) with Microsoft SmartScreen enabled.
