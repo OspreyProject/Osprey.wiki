@@ -5,6 +5,4 @@ If you want to disable ignoring frame navigation and have Osprey check every URL
 1. Right-click Osprey's icon in your extension toolbar.
 2. Click the 'Ignore frame navigation' setting in the context menu.
 
-   ![image](https://github.com/user-attachments/assets/8b0c784c-06c1-46e9-9293-5add6ba75bf8)
-
 You can test frame navigations being detected by visiting [this test page](https://demo.smartscreen.msft.net/other/exploit_frame.html) with Microsoft SmartScreen enabled.
