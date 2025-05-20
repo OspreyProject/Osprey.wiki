@@ -3,7 +3,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 ## Chrome
 ### Windows (Registry Editor)
 1. Open `chrome://extensions`, turn on `Developer mode`, and copy Osprey's extension ID.
-2. Open the Registry Editor and navigate to `HKLM\SOFTWARE\Policies\Google\Chrome\3rdParty\Extensions\<extensionID>\policy`. Make sure to replace the `<extensionID> field with the ID you copied in the previous step. If this key doesn't exist, which it likely doesn't, you need to create it manually.
+2. Open the Registry Editor and navigate to `HKLM\SOFTWARE\Policies\Google\Chrome\3rdParty\Extensions\<extensionID>\policy`. Make sure to replace the `<extensionID>` field with the ID you copied in the previous step. If this key doesn't exist, which it likely doesn't, you need to create it manually.
 3. Right-click the background and click `New >` and then `DWORD (32-bit Value)`. Input the name of the key you want to add. The available keys and their descriptions can be found in the [policies.json](https://github.com/Foulest/Osprey/blob/main/src/main/policies.json) file.
 4. If the key is a `boolean`, setting the `Value data` to `0` means false, and `1` means true. If the key is an `integer`, set the `Value data` to your desired number and make sure to change the `Base` to `Decimal`.
 5. Reload Osprey in `chrome://extensions` to apply your changes.
@@ -20,7 +20,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 ## Edge
 ### Windows (Registry Editor)
 1. Open `edge://extensions`, turn on `Developer mode`, and copy Osprey's extension ID.
-2. Open the Registry Editor and navigate to `HKLM\SOFTWARE\Policies\Microsoft\Edge\3rdParty\Extensions\<extensionID>\policy`. Make sure to replace the `<extensionID> field with the ID you copied in the previous step. If this key doesn't exist, which it likely doesn't, you need to create it manually.
+2. Open the Registry Editor and navigate to `HKLM\SOFTWARE\Policies\Microsoft\Edge\3rdParty\Extensions\<extensionID>\policy`. Make sure to replace the `<extensionID>` field with the ID you copied in the previous step. If this key doesn't exist, which it likely doesn't, you need to create it manually.
 3. Right-click the background and click `New >` and then `DWORD (32-bit Value)`. Input the name of the key you want to add. The available keys and their descriptions can be found in the [policies.json](https://github.com/Foulest/Osprey/blob/main/src/main/policies.json) file.
 4. If the key is a `boolean`, setting the `Value data` to `0` means false, and `1` means true. If the key is an `integer`, set the `Value data` to your desired number and make sure to change the `Base` to `Decimal`.
 5. Reload Osprey in `chrome://extensions` to apply your changes.
@@ -61,7 +61,23 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "LockProtectionOptions": true/false,
             "DisableClearAllowedSites": true/false,
             "IgnoreFrameNavigation": true/false,
-            "CacheExpirationSeconds": 60 - 2592000 (default is 86400)
+            "CacheExpirationSeconds": 60 - 2592000 (default is 86400),
+            "SmartScreenEnabled": true/false,
+            "SymantecEnabled": true/false,
+            "EmsisoftEnabled": true/false,
+            "BitdefenderEnabled": true/false,
+            "NortonEnabled": true/false,
+            "GDATAEnabled": true/false,
+            "MalwareURLEnabled": true/false,
+            "CloudflareEnabled": true/false,
+            "Quad9Enabled": true/false,
+            "DNS0Enabled": true/false,
+            "CleanBrowsingEnabled": true/false,
+            "CIRAEnabled": true/false,
+            "AdGuardEnabled": true/false,
+            "SwitchCHEnabled": true/false,
+            "CERTEEEnabled": true/false,
+            "ControlDEnabled": true/false
           }
         }
       }
