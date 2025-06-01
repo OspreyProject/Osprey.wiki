@@ -25,13 +25,10 @@ This is the list of providers that absolutely will **not** be added:
 * [Webroot Web Threat Shield](https://chromewebstore.google.com/detail/web-threat-shield/kjeghcllfecehndceplomkocgfbklffd)
 * [Kaspersky Web Protection](https://addons.mozilla.org/en-US/firefox/addon/kaspersky-protection-2021)
 * [Google Safe Browsing](https://safebrowsing.google.com)
-* [Cisco Umbrella DNS](https://umbrella.cisco.com)
-* [OpenDNS Security DNS](https://opendns.com)
 * [CRDF Threat Center](https://threatcenter.crdf.fr)
 * [Hagezi DNS Blocklists](https://github.com/hagezi/dns-blocklists)
 * [TOTAL WebShield](https://totalwebshield.com)
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
-* [Yandex Security DNS](https://dns.yandex.com)
 * [Fake-Shop Detector](https://fakeshop.at/en)
 * [Mnemonic Secure DNS](https://mnemonic.io/solutions/secure-dns)
 * [Harmony Web Protection](https://chromewebstore.google.com/detail/harmony-web-protection-ad/deakbjemijlmlcehdgejmdpekkceodmk)
@@ -48,6 +45,5 @@ There could be multiple reasons for this:
 4. The provider's API framework is otherwise incompatible.
 5. The provider directly permits its usage in Osprey.
 6. The provider offers a similarly effective API.
-7. The provider's API collects and stores query logs.
 
 If you're thinking of asking for one of these to be added, don't bother.
