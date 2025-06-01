@@ -39,6 +39,7 @@ This is the list of providers that absolutely will **not** be added:
 * [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
 * [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
 * [ScamAdviser](https://scamadviser.com)
+* [MalwareURL](https://malwareurl.com)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
