@@ -3,6 +3,7 @@ To keep Osprey up to date, I regularly test new extensions and APIs to determine
 This is the list of providers that absolutely will **not** be added:
 
 * [360 Internet Protection](https://chromewebstore.google.com/detail/360-internet-protection/glcimepnljoholdmjchkloafkggfoijh)
+* [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
 * [AVG Online Security](https://chromewebstore.google.com/detail/avg-online-security/nbmoafcmbajniiapeidgficgifbfmjfo)
 * [Avast Online Security](https://chromewebstore.google.com/detail/avast-online-security-pri/gomekmidlodglbbmalcneegieacbdmki)
 * [Avira Browser Safety](https://chromewebstore.google.com/detail/avira-browser-safety/flliilndjeohchalpbbcdekjklbdgfkk)
@@ -37,7 +38,6 @@ This is the list of providers that absolutely will **not** be added:
 * [WOT: Website Security](https://chromewebstore.google.com/detail/wot-website-security-safe/bhmmomiinigofkjcapegjjndpbikblnp)
 * [WebDefender: Privacy Protection](https://chromewebstore.google.com/detail/webdefender-antivirus-pri/hlcgjogehgfjdkkdpnhnlmhnmacaemle)
 * [Webroot Web Threat Shield](https://chromewebstore.google.com/detail/web-threat-shield/kjeghcllfecehndceplomkocgfbklffd)
-* [a9 Web Protection](https://chromewebstore.google.com/detail/a9-web-protection-safe-we/jlgejeheelddbpdieihdpmnlodbpljnc)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
