@@ -67,7 +67,6 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "ControlDSecurityEnabled": true/false,
             "ControlDFamilyEnabled": true/false,
             "PrecisionSecEnabled": true/false,
-            "BitdefenderEnabled": true/false,
             "GDATAEnabled": true/false,
             "SmartScreenEnabled": true/false,
             "NortonEnabled": true/false,
