@@ -9,6 +9,7 @@ This is the list of providers that absolutely will **not** be added:
 * [Avast Online Security](https://chromewebstore.google.com/detail/avast-online-security-pri/gomekmidlodglbbmalcneegieacbdmki)
 * [Avira Browser Safety](https://chromewebstore.google.com/detail/avira-browser-safety/flliilndjeohchalpbbcdekjklbdgfkk)
 * [BebasDNS](https://github.com/bebasid/bebasdns/blob/main/README.en.md)
+* [Bitdefender TrafficLight](https://www.bitdefender.com/en-us/consumer/trafficlight)
 * [BrowserGuard Anti-Phishing](https://chromewebstore.google.com/detail/anti-phising-safer-browsi/jkokgpghakemlglpcdajghjjgliaamgc)
 * [Browsing Protection by F-Secure](https://microsoftedge.microsoft.com/addons/detail/browsing-protection-by-f/cpikpibllpjmpnchjajlibnmmomnnhnm)
 * [CRDF Threat Center](https://threatcenter.crdf.fr)
