@@ -31,6 +31,7 @@ This is the list of providers that absolutely will **not** be added:
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
 * [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
+* [OpenBLD](https://openbld.net)
 * [RemindSecure Anti-Phishing](https://chromewebstore.google.com/detail/remindsecure-anti-phishin/efgndglekfjaibjjfhinljllmfloneeh)
 * [SafeToOpen Online Security](https://chromewebstore.google.com/detail/safetoopen-online-securit/ekfkopmgnijagfmjgcjkbffcnmggekec)
 * [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
