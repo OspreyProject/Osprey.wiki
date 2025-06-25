@@ -1,4 +1,3 @@
-
 If you want to restore Osprey's settings back to default, here's how:
 
 1. Right-click Osprey's icon in your extension toolbar.
