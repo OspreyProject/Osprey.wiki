@@ -32,6 +32,8 @@ This is the list of providers that absolutely will **not** be added:
 * [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
 * [OpenBLD](https://openbld.net)
+* [OpenPhish](https://openphish.com)
+* [PhishTank](https://phishtank.org)
 * [RemindSecure Anti-Phishing](https://chromewebstore.google.com/detail/remindsecure-anti-phishin/efgndglekfjaibjjfhinljllmfloneeh)
 * [SafeToOpen Online Security](https://chromewebstore.google.com/detail/safetoopen-online-securit/ekfkopmgnijagfmjgcjkbffcnmggekec)
 * [Sapher Browser Protection](https://chromewebstore.google.com/detail/sapher-browser-extension/jlockkpkghgcopbhedombgpacgchifmo)
@@ -43,6 +45,7 @@ This is the list of providers that absolutely will **not** be added:
 * [WOT: Website Security](https://chromewebstore.google.com/detail/wot-website-security-safe/bhmmomiinigofkjcapegjjndpbikblnp)
 * [WebDefender: Privacy Protection](https://chromewebstore.google.com/detail/webdefender-antivirus-pri/hlcgjogehgfjdkkdpnhnlmhnmacaemle)
 * [Webroot Web Threat Shield](https://chromewebstore.google.com/detail/web-threat-shield/kjeghcllfecehndceplomkocgfbklffd)
+* [Zonefiles.io](https://zonefiles.io)
 
 There could be multiple reasons for this:
 1. The provider doesn't have or use a public API.
