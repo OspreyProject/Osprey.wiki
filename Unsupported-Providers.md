@@ -31,6 +31,7 @@ This is the list of providers that absolutely will **not** be added:
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
 * [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
+* [OISD](https://oisd.nl)
 * [OpenBLD](https://openbld.net)
 * [OpenPhish](https://openphish.com)
 * [PhishTank](https://phishtank.org)
