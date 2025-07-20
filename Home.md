@@ -14,7 +14,7 @@ Check these pages before asking a question. Your answer might be in here!
 
 **Q: What do I do when I get a false positive?**
 
-A: Use the 'Report this website as safe' button and click either 'Continue anyway' or 'Temporarily allow this website'. If the false positive still occurs, disable the offending protection provider in the settings.
+A: Use the 'Report this website as safe' button and click either 'Continue anyway' or 'Always ignore this website'. If the false positive still occurs, disable the offending protection provider in the settings.
 
 **Q: Does enabling more protection options slow down browsing?**
 
