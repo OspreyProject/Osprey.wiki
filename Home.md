@@ -4,6 +4,7 @@ Check these pages before asking a question. Your answer might be in here!
 
 ### Table of Contents
 * [Ignoring Frame Navigation](https://github.com/Foulest/Osprey/wiki/Ignoring-Frame-Navigation)
+* [Integrating with Osprey](https://github.com/Foulest/Osprey/wiki/Integrating-with-Osprey)
 * [Clearing Allowed Sites List](https://github.com/Foulest/Osprey/wiki/Clearing-Allowed-Sites-List)
 * [Restore Default Settings](https://github.com/Foulest/Osprey/wiki/Restore-Default-Settings)
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
