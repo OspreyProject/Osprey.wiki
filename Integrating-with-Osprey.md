@@ -165,6 +165,12 @@ Osprey requires your DNS servers to:
 5. Have filtering for malicious and/or phishing websites
 6. Avoid blocking links to advertisements or trackers
 
+Fundamentally, all DNS servers need to:
+1. Allow a URL to be passed on in the request
+2. Return with whether that URL should be blocked
+
+How it happens is up to the framework of your DNS server.
+
 ***
 
 ### Examples
