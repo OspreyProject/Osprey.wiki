@@ -12,7 +12,11 @@ Osprey requires your API to:
 5. Accept URLs passed on through either the request URL itself, in the payload, or headers
 6. Have filtering for malicious and/or phishing websites
 
-Fundamentally, all APIs need to respond to requests for a URL to determine if a site is a threat.
+Fundamentally, all APIs need to:
+1. Allow a URL to be passed on in the request
+2. Return with whether that URL should be blocked
+
+How it happens is up to the framework of your API.
 
 ***
 
