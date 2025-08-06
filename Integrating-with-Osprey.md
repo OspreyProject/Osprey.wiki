@@ -6,7 +6,7 @@ These are a few helpful resources on how to integrate your threat intelligence A
 
 Osprey requires your API to:
 1. Have no global rate limit for requests
-2. Require no API key or a public, hard-coded API key to use
+2. Require either no API key, or a public, hard-coded API key to use
 2. Support requests using either the `GET` or `POST` methods
 4. Respond to the `application/json` request type
 5. Accept URLs passed on through either the request URL itself, in the payload, or headers
