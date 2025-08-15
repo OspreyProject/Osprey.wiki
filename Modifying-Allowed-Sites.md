@@ -44,4 +44,4 @@ Here's an example of valid JSON for reference:
     },
 ```
 
-After editing the list and ensuring it's valid JSON, double-click the section on the right of `allowedCache`, then copy and paste it back into place. Make sure to reload the extension.
+After editing the list and ensuring it's valid JSON, double-click the section on the right of `allowedCache`, then copy and paste it back into place. **Make sure to reload the extension to save your changes.**
