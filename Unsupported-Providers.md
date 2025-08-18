@@ -18,6 +18,7 @@ This is the list of providers that absolutely will **not** be added:
 * [ESET Browser Privacy & Security](https://chromewebstore.google.com/detail/eset-browser-privacy-secu/oombnmpbbhbakfpfgdflaajkhicgfaam)
 * [FDev Security](https://chromewebstore.google.com/detail/fdev-security/aehklbpkgdnlphgdbjgmlinnlmonpbcn)
 * [Fake-Shop Detector](https://fakeshop.at/en)
+* [G DATA Web Protection](https://www.gdata-software.com)
 * [Google Safe Browsing](https://safebrowsing.google.com)
 * [Guardio Protection](https://chromewebstore.google.com/detail/guardio-protection-for-ch/gjfpmkejnolcfklaaddjnckanhhgegla)
 * [Hagezi DNS Blocklists](https://github.com/hagezi/dns-blocklists)
