@@ -9,6 +9,8 @@ If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website
 
 If you want to modify the list directly in the extension's local storage cache, here's how:
 
+> **Note:** This is fairly technical, and a GUI will be available in the future. Osprey automatically ignores websites that come back clean for 24 hours, doesn't break websites or block page elements, and you can permanently ignore/allow any websites from the block page. Most of this is not strictly necessary.
+
 ### Chrome/Edge
 1. Open `chrome://extensions` or `edge://extensions` and turn on Developer mode.
 2. Open Osprey's settings and click `service worker` under `Inspect views`.
