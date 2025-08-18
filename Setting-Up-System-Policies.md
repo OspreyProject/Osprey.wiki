@@ -68,25 +68,18 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "ControlDSecurityEnabled": true/false,
             "ControlDFamilyEnabled": true/false,
             "PrecisionSecEnabled": true/false,
-            "GDATAEnabled": true/false,
             "CERTEEEnabled": true/false,
-            "CIRASecurityEnabled": true/false,
-            "CIRAFamilyEnabled": true/false,
             "CleanBrowsingSecurityEnabled": true/false,
             "CleanBrowsingFamilyEnabled": true/false,
-            "CleanBrowsingAdultEnabled": true/false,
             "CloudflareSecurityEnabled": true/false,
             "CloudflareFamilyEnabled": true/false,
             "DNS0SecurityEnabled": true/false,
-            "DNS0KidsEnabled": true/false,
+            "DNS0FamilyEnabled": true/false,
             "DNS4EUSecurityEnabled": true/false,
             "DNS4EUFamilyEnabled": true/false,
             "SmartScreenEnabled": true/false,
             "NortonEnabled": true/false,
-            "OpenDNSSecurityEnabled": true/false,
-            "OpenDNSFamilyShieldEnabled": true/false,
-            "Quad9Enabled": true/false,
-            "SwitchCHEnabled": true/false
+            "Quad9Enabled": true/false
           }
         }
       }
