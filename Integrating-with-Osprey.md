@@ -308,9 +308,9 @@ Modifying the TTL:
 ```js
 // CERT-EE's way of blocking the domain.
 if (filteringDataString.endsWith("180,0,0,9,58,128")) {
-    console.debug(`[CERT-EE] Added URL to blocked cache: ${url}`);
-    BrowserProtection.cacheManager.addUrlToBlockedCache(urlObject, "certEE", ProtectionResult.ResultType.MALICIOUS);
-    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, ProtectionResult.ResultOrigin.CERT_EE), (new Date()).getTime() - startTime);
+    console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
+    CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
+    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
     return;
 }
 ```
@@ -319,9 +319,9 @@ Modifying the status code:
 ```js
 // CleanBrowsing's way of blocking the domain.
 if (filteringData[3] === 131) {
-    console.debug(`[CleanBrowsing Security] Added URL to blocked cache: ${url}`);
-    BrowserProtection.cacheManager.addUrlToBlockedCache(urlObject, "cleanBrowsingSecurity", ProtectionResult.ResultType.MALICIOUS);
-    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, ProtectionResult.ResultOrigin.CLEANBROWSING_SECURITY), (new Date()).getTime() - startTime);
+    console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
+    CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
+    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
     return;
 }
 ```
@@ -331,9 +331,9 @@ Using JSON to convey a blocked page:
 // Cloudflare's way of blocking the domain.
 if (filteringDataString.includes("EDE(16): Censored") ||
     filteringDataString.includes("\"TTL\":60,\"data\":\"0.0.0.0\"")) {
-    console.debug(`[Cloudflare Security] Added URL to blocked cache: ${url}`);
-    BrowserProtection.cacheManager.addUrlToBlockedCache(urlObject, "cloudflareSecurity", ProtectionResult.ResultType.MALICIOUS);
-    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, ProtectionResult.ResultOrigin.CLOUDFLARE_SECURITY), (new Date()).getTime() - startTime);
+    console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
+    CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
+    callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
     return;
 }
 ```
