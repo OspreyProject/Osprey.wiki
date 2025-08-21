@@ -45,29 +45,33 @@ async function checkUrlWithPrecisionSec(settings) {
         return;
     }
 
+    const origin = ProtectionResult.Origin.PRECISIONSEC;
+    const shortName = ProtectionResult.ShortName[origin];
+    const cacheName = ProtectionResult.CacheName[origin];
+
     // Checks if the URL is in the allowed cache
-    if (isUrlInAllowedCache(urlObject, urlHostname, "precisionSec")) {
-        console.debug(`[PrecisionSec] URL is already allowed: ${url}`);
-        callback(new ProtectionResult(url, ProtectionResult.ResultType.KNOWN_SAFE, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+    if (CacheManager.isUrlInAllowedCache(urlObject, cacheName)) {
+        console.debug(`[${shortName}] URL is already allowed: ${url}`);
+        callback(new ProtectionResult(url, ProtectionResult.ResultType.KNOWN_SAFE, origin));
         return;
     }
 
     // Checks if the URL is in the blocked cache
-    if (isUrlInBlockedCache(urlObject, urlHostname, "precisionSec")) {
-        console.debug(`[PrecisionSec] URL is already blocked: ${url}`);
-        callback(new ProtectionResult(url, BrowserProtection.cacheManager.getBlockedResultType(url, "precisionSec"), ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+    if (CacheManager.isUrlInBlockedCache(urlObject, cacheName)) {
+        console.debug(`[${shortName}] URL is already blocked: ${url}`);
+        callback(new ProtectionResult(url, CacheManager.getBlockedResultType(url, cacheName), origin));
         return;
     }
 
     // Checks if the URL is in the processing cache
-    if (isUrlInProcessingCache(urlObject, urlHostname, "precisionSec")) {
-        console.debug(`[PrecisionSec] URL is already processing: ${url}`);
-        callback(new ProtectionResult(url, ProtectionResult.ResultType.WAITING, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+    if (CacheManager.isUrlInProcessingCache(urlObject, cacheName)) {
+        console.debug(`[${shortName}] URL is already processing: ${url}`);
+        callback(new ProtectionResult(url, ProtectionResult.ResultType.WAITING, origin));
         return;
     }
 
     // Adds the URL to the processing cache to prevent duplicate requests
-    BrowserProtection.cacheManager.addUrlToProcessingCache(urlObject, "precisionSec", tabId);
+    CacheManager.addUrlToProcessingCache(urlObject, cacheName, tabId);
 
     const apiUrl = `https://api.precisionsec.com/check_url/${encodeURIComponent(url)}`;
 
@@ -83,8 +87,8 @@ async function checkUrlWithPrecisionSec(settings) {
 
         // Return early if the response is not OK
         if (!response.ok) {
-            console.warn(`[PrecisionSec] Returned early: ${response.status}`);
-            callback(new ProtectionResult(url, ProtectionResult.ResultType.FAILED, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+            console.warn(`[${shortName}] Returned early: ${response.status}`);
+            callback(new ProtectionResult(url, ProtectionResult.ResultType.FAILED, origin));
             return;
         }
 
@@ -93,26 +97,26 @@ async function checkUrlWithPrecisionSec(settings) {
 
         // Malicious
         if (result === "Malicious") {
-            console.debug(`[PrecisionSec] Added URL to blocked cache: ${url}`);
-            BrowserProtection.cacheManager.addUrlToBlockedCache(urlObject, "precisionSec", ProtectionResult.ResultType.MALICIOUS);
-            callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+            console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
+            CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
+            callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
             return;
         }
 
         // Safe/Trusted
         if (result === "No result") {
-            console.debug(`[PrecisionSec] Added URL to allowed cache: ${url}`);
-            BrowserProtection.cacheManager.addUrlToAllowedCache(urlObject, "precisionSec");
-            callback(new ProtectionResult(url, ProtectionResult.ResultType.ALLOWED, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+            console.debug(`[${shortName}] Added URL to allowed cache: ${url}`);
+            CacheManager.addUrlToAllowedCache(urlObject, cacheName);
+            callback(new ProtectionResult(url, ProtectionResult.ResultType.ALLOWED, origin));
             return;
         }
 
         // Unexpected result
-        console.warn(`[PrecisionSec] Returned an unexpected result for URL ${url}: ${data}`);
-        callback(new ProtectionResult(url, ProtectionResult.ResultType.ALLOWED, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+        console.warn(`[${shortName}] Returned an unexpected result for URL ${url}: ${data}`);
+        callback(new ProtectionResult(url, ProtectionResult.ResultType.ALLOWED, origin));
     } catch (error) {
-        console.debug(`[PrecisionSec] Failed to check URL: ${error}`);
-        callback(new ProtectionResult(url, ProtectionResult.ResultType.FAILED, ProtectionResult.ResultOrigin.PRECISIONSEC), (new Date()).getTime() - startTime);
+        console.debug(`[${shortName}] Failed to check URL: ${error}`);
+        callback(new ProtectionResult(url, ProtectionResult.ResultType.FAILED, origin));
     }
 }
 ```
