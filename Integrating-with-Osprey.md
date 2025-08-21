@@ -306,7 +306,6 @@ You can convey a blocked response by either:
 
 Modifying the TTL:
 ```js
-// CERT-EE's way of blocking the domain.
 if (filteringDataString.endsWith("180,0,0,9,58,128")) {
     console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
     CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
@@ -317,7 +316,6 @@ if (filteringDataString.endsWith("180,0,0,9,58,128")) {
 
 Modifying the status code:
 ```js
-// CleanBrowsing's way of blocking the domain.
 if (filteringData[3] === 131) {
     console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
     CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
@@ -328,7 +326,6 @@ if (filteringData[3] === 131) {
 
 Using JSON to convey a blocked page:
 ```js
-// Cloudflare's way of blocking the domain.
 if (filteringDataString.includes("EDE(16): Censored") ||
     filteringDataString.includes("\"TTL\":60,\"data\":\"0.0.0.0\"")) {
     console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
