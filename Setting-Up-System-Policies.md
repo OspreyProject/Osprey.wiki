@@ -40,7 +40,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
 
 ### Windows (policies.json)
 
-> Note: This method will not work if Firefox is already being managed using Group Policy.
+> **Note:** This method will not work if Firefox is already being managed using Group Policy.
 
 1. Navigate to the directory where Firefox is installed in your File Explorer.
 2. Create a folder named `distribution` if it doesn't already exist.
