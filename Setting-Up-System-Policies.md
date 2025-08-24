@@ -59,7 +59,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "HideContinueButtons": true/false,
             "HideReportButton": true/false,
             "LockProtectionOptions": true/false,
-            "DisableClearAllowedSites": true/false,
+            "DisableClearAllowedWebsites": true/false,
             "IgnoreFrameNavigation": true/false,
             "CacheExpirationSeconds": 60 - 2592000 (default is 86400),
             "AdGuardSecurityEnabled": true/false,
