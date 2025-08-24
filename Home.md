@@ -5,7 +5,7 @@ Check these pages before asking a question. Your answer might be in here!
 ### Table of Contents
 * [Ignoring Frame Navigation](https://github.com/Foulest/Osprey/wiki/Ignoring-Frame-Navigation)
 * [Integrating with Osprey](https://github.com/Foulest/Osprey/wiki/Integrating-with-Osprey)
-* [Modifying Allowed Sites](https://github.com/Foulest/Osprey/wiki/Modifying-Allowed-Sites)
+* [Modifying Allowed Websites](https://github.com/Foulest/Osprey/wiki/Modifying-Allowed-Websites)
 * [Restore Default Settings](https://github.com/Foulest/Osprey/wiki/Restore-Default-Settings)
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
 * [Toggling Notifications](https://github.com/Foulest/Osprey/wiki/Toggling-Notifications)
