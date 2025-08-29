@@ -73,7 +73,7 @@ async function checkUrlWithPrecisionSec(settings) {
     // Adds the URL to the processing cache to prevent duplicate requests
     CacheManager.addUrlToProcessingCache(urlObject, cacheName, tabId);
 
-    const apiUrl = `https://api.precisionsec.com/check_url/${encodeURIComponent(url)}`;
+    const apiUrl = `https://api.precisionsec.com/check_url/${encodedURL}`;
 
     try {
         const response = await fetch(apiUrl, {
@@ -238,8 +238,7 @@ async function checkUrlWithQuad9(settings) {
         await new Promise(resolve => setTimeout(resolve, nonPartnerDelay));
     }
 
-    const encodedQuery = encodeDNSQuery(encodeURIComponent(urlHostname));
-    const filteringURL = `https://dns.quad9.net/dns-query?dns=${encodedQuery}`;
+    const filteringURL = `https://dns.quad9.net/dns-query?dns=${encodedDNSQuery}`;
 
     try {
         const filteringResponse = await fetch(filteringURL, {
