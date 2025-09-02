@@ -77,7 +77,6 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "DNS0FamilyEnabled": true/false,
             "DNS4EUSecurityEnabled": true/false,
             "DNS4EUFamilyEnabled": true/false,
-            "NortonEnabled": true/false,
             "Quad9Enabled": true/false
           }
         }
