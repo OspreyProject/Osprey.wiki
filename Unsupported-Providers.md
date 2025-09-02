@@ -33,6 +33,7 @@ This is the list of providers that absolutely will **not** be added:
 * [Mullvad Security DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls#dns-features)
 * [Netcraft Extension](https://chromewebstore.google.com/detail/netcraft-extension/bmejphbfclcpmpohkggcjeibfilpamia)
 * [Nighthawk by PhishFort](https://chromewebstore.google.com/detail/nighthawk-by-phishfort/bdiohckpogchppdldbckcdjlklanhkfc)
+* [Norton Safe Web](https://safeweb.norton.com)
 * [OISD](https://oisd.nl)
 * [OpenBLD](https://openbld.net)
 * [OpenDNS](https://opendns.com)
