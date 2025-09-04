@@ -10,6 +10,7 @@ Check these pages before asking a question. Your answer might be in here!
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
 * [Toggling Notifications](https://github.com/Foulest/Osprey/wiki/Toggling-Notifications)
 * [Unsupported Providers](https://github.com/Foulest/Osprey/wiki/Unsupported-Providers)
+* [URL Lookup Privacy](https://github.com/Foulest/Osprey/wiki/URL-Lookup-Privacy)
 
 ### Frequently Asked Questions
 
