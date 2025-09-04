@@ -3,6 +3,8 @@
 Curious about how Osprey stacks up against others? Check out this table below:
 
 > **Note:** Slowdowns were tested using Speedometer 3.1.
+> 
+> If you believe there are any mistakes, open an issue in the [Issues section](https://github.com/Foulest/Osprey/issues).
 
 | Product Name  | Open-Source | Free to Use | No Privacy Concerns | No Slowdowns | On All Browsers | >90% on OpenPhish |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
