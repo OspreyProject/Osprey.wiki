@@ -16,14 +16,14 @@ Curious about how Osprey stacks up against others? Check out this table below:
 | [WebDefender: Antivirus & Privacy Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [SpyHunter Web Security]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [SafeToOpen Online Security]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
-| [AlionWeb - Blocking Malicious and Other Content]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
+| [AlionWeb: Blocking Malicious and Other Content]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Criminal IP: AI-based Phishing Link Checker]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Malwarebytes Browser Guard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Avast Online Security & Privacy]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Urban Browser Guard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Symantec Browser Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Blue Arca PhishGuard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
-| [Starphish | AI-Powered Phishing Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
+| [Starphish: AI-Powered Phishing Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [PIXM Phishing Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Microsoft Defender Browser Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Nighthawk by PhishFort]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
