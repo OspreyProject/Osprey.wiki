@@ -1,4 +1,4 @@
-## Manual Installations
+## Accessing Developer Builds
 
 > **Note:** You need to have a GitHub account to download artifacts.
 
@@ -27,4 +27,4 @@ Here's how to install Osprey manually for developer builds:
 5. Click the gear icon and select `Install Add-on From File`.
 6. Select the downloaded ZIP file and click `Select Folder`.
 
-Osprey should now be installed in your browser.
+A developer build of Osprey should now be installed in your browser.
