@@ -15,7 +15,6 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 | [Netcraft Extension]() | ❌ | ✅ | ❌ (collects PII, web history, user activity; retention unclear) | ✅ (no page load impact) | ✅ | ❌ (65.3% block rate) |
 | [SpyHunter Web Security]() | ❌ | ✅ | ❌ (collects location, web history; shares data with third parties; retention unclear; used for marketing) | ✅ (no page load impact) | ✅ | ❌ (51% block rate) |
 | [SafeToOpen Online Security]() | ❌ | ✅ | 🟨 (collects location, website content; privacy policy analysis TBD) | ❌ (47% slower page load, **hangs entire browser on pages with complex DOMs**) | ✅ | ✅ (94% rate) |
-| [Criminal IP: AI-based Phishing Link Checker]() | ❌ | ❔ | 🟨 (collects web history) | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Malwarebytes Browser Guard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Avast Online Security & Privacy]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Urban Browser Guard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
