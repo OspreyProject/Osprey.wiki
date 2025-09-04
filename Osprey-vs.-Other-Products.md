@@ -1,0 +1,9 @@
+## Osprey vs. Other Products
+
+Curious about how Osprey stacks up against others? Check out this table below:
+
+| Product Name  | Open-Source | Free to Use | No Privacy Concerns | No Slowdowns | On All Browsers | >90% on OpenPhish |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [Osprey: Browser Protection](https://osprey.ac) | ✅ (GPLv3) | ✅ | ✅ | ✅ | ✅ | ✅ (99.99% rate) |
+| [Mozo Online Security](https://reasonlabs.com/platform/products/online-security) | ❌ | ❌ | ❌ (invasive permissions, sends web history, website content to third-parties) | ❔ | ❌ (Chromium-only) | (❔% rate) |
+| [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ❌ | ✅ | ✅ | ❌ (32.6% slower page load) | ✅ | (❔% rate) |
