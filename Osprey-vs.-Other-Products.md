@@ -10,7 +10,7 @@ Curious about how Osprey stacks up against others? Check out this table below:
 | [Mozo Online Security](https://reasonlabs.com/platform/products/online-security) | ❌ | 🟨 (14-day free trial, requires an account) | ❌ (invasive permissions, sends web history, website content to third-parties) | ❌ (slowed browser to grinding halt during OpenPhish test, **completely unusable**) | ❌ (Not on Firefox) | ❌ (0% rate; unable to complete test) |
 | [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ❌ | ✅ | 🟨 (collects website content, non-invasive retention, no third parties) | ❌ (32.6% slower page load) | ✅ | ❌ (65.6% rate) |
 | [WOT: Website Security & Safety Checker](https://mywot.com/browser-safe-browsing) | ❌ | ✅ | ❌ (collects web history, website content, purchases, chatbot content; shares with affiliates/third-parties; opt-out required; vague retention) | ❌ (7.5% slower page load) | ✅ | ❌ (6% rate) |
-| [Guardio Protection](https://guard.io) | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❌ (Not on Firefox) | ❔ (6% rate) |
+| [Guardio Protection](https://guard.io) | ❌ | 🟨 (optional free trial, account needed) | ❌ (shares URL metadata with providers/analytics; unclear retention limits; marketing/ads cookies & emails by default) | ❔ (% slower page load) | ❌ (Not on Firefox) | ❔ (6% rate) |
 | [Trend Micro ID Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Netcraft Extension]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [WebDefender: Antivirus & Privacy Protection]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
