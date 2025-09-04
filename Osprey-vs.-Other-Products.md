@@ -16,7 +16,7 @@ Curious about how Osprey stacks up against others? Check out this table below:
 | [Trend Micro ID Protection]() | ❌ | 🟨 (mandatory free trial, requires an account) | ❌ (invasive permissions; collects web history, website content; retention unclear) | ✅ (no page load impact) | ❌ (Not on Firefox) | ❌ (0% block rate) |
 | [Netcraft Extension]() | ❌ | ✅ | ❌ (collects PII, web history, user activity; retention unclear) | ✅ (no page load impact) | ✅ | ❌ (65.3% block rate) |
 | [SpyHunter Web Security]() | ❌ | ✅ | ❌ (collects location, web history; shares data with third parties; retention unclear; used for marketing) | ✅ (no page load impact) | ✅ | ❌ (51% block rate) |
-| [SafeToOpen Online Security]() | ❌ | ✅ | ❔ | ❌ (47% slower page load, **hangs entire browser on pages with complex DOMs**) | ✅ | ✅ (94% rate) |
+| [SafeToOpen Online Security]() | ❌ | ✅ | 🟨 (collects location, website content; privacy policy analysis TBD) | ❌ (47% slower page load, **hangs entire browser on pages with complex DOMs**) | ✅ | ✅ (94% rate) |
 | [AlionWeb: Blocking Malicious and Other Content]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Criminal IP: AI-based Phishing Link Checker]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Malwarebytes Browser Guard]() | ❔ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
