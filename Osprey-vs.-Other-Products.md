@@ -4,7 +4,7 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 
 > **Note:** Slowdowns were tested using Speedometer 3.1. "All Browsers" excludes Safari and mobile browsers.
 > 
-> Certain extensions were skipped due to either low user counts, not being functional, or not being free without a trial.
+> Certain extensions were skipped due to either low user counts, not being functional, or only being "free" with a mandatory free trial.
 
 | Product Name | No Accounts | No Privacy Concerns | No Slowdowns | On All Browsers | Multiple Languages | >80% on OpenPhish |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
