@@ -16,7 +16,7 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 | [SpyHunter Web Security]() | ❌ | ✅ | ❌ (collects location, web history; shares data with third parties; retention unclear; used for marketing) | ✅ (no page load impact) | ✅ | ❌ (51% block rate) |
 | [SafeToOpen Online Security]() | ❌ | ✅ | 🟨 (collects location, website content; privacy policy analysis TBD) | ❌ (47% slower page load, **hangs entire browser on pages with complex DOMs**) | ✅ | ✅ (94% rate) |
 | [Malwarebytes Browser Guard]() | ❌ | ✅ | 🟨 (collects web history; privacy policy analysis TBD) | ❌ (43% slower page load) | ✅ | ❌ (61% rate) |
-| [Avast Online Security & Privacy]() | ❌ | ✅ | 🟨 (collects location, web history, user activity, website content; privacy policy analysis TBD) | ✅ (no page load impact) | ✅ | ❔ (6% rate) |
+| [Avast Online Security & Privacy]() | ❌ | ✅ | 🟨 (collects location, web history, user activity, website content; privacy policy analysis TBD) | ✅ (no page load impact) | ✅ | ❌ (81.6% rate) |
 | [Urban Browser Guard]() | ❌ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Symantec Browser Protection]() | ❌ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
 | [Blue Arca PhishGuard]() | ❌ | ❔ | ❔ | ❔ (% slower page load) | ❔ | ❔ (6% rate) |
