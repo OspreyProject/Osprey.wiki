@@ -9,7 +9,7 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 | Product Name | No Accounts | No Privacy Concerns | No Slowdowns | On All Browsers | Multiple Languages | >80% on OpenPhish |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [**Osprey: Browser Protection**](https://osprey.ac) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ✅ | ✅ (81 languages) | ✅ (99% block rate) |
-| [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ (32.6% slower page load) | ✅ | ✅ (21 languages) | ❌ (66% block rate) |
+| [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ (33% slower page load) | ✅ | ✅ (21 languages) | ❌ (66% block rate) |
 | [WOT: Website Security & Safety Checker](https://mywot.com/browser-safe-browsing) | ✅ | ❌ (collects web history, website content, purchases, chatbot content; shares with affiliates/third-parties; opt-out required; retention unclear) | ✅ (no page load impact) | ✅ | ✅ (21 languages) | ❌ (6% block rate) |
 | [Guardio Protection](https://guard.io) | ❌ | ❌ (shares URL metadata with providers/analytics; retention unclear; marketing/ads cookies & emails by default) | ❌ (19% slower page load) | ❌ (Not on Firefox) | ❌ | ✅ (97% block rate) |
 | [Netcraft Extension](https://netcraft.com/resources/apps-and-extensions/browser-extension) | ✅ | ❌ (collects PII, web history, user activity; retention unclear) | ✅ (no page load impact) | ✅ | ❌ | ❌ (65% block rate) |
