@@ -1,24 +1,22 @@
-These are a few helpful resources on how to integrate your threat intelligence API feed into Osprey.
+These are a few helpful resources on integrating your threat protection API/DNS server(s) into Osprey.
 
-> Note: All integrations need to have a way of responding to and handling false positive reports.
+## Overview
+
+Osprey is installed locally on the end users' browsers, and **they** make lookup requests to your API/DNS servers. Osprey does **not** utilize local threat intelligence feeds or central servers to make lookup requests, ensuring maximum privacy and up-to-date information for end users. This does mean that your API will have to be **publicly exposed**, so it's best to limit what data is available to Osprey's users.
+
+Here's how lookups work:
+1. A user visits a website that hasn't yet been cached locally
+2. Osprey will send a request to your API with the URL
+3. Your API responds with info about the URL (categories, threat score, etc.)
+4. Osprey reads this and puts up the block page for that URL
 
 ## Cloud APIs
 
 Osprey requires your API to:
-1. Have no global rate limit for requests
-2. Require either no API key, or a public, hard-coded API key to use
-2. Support requests using either the `GET` or `POST` methods
-4. Respond to the `application/json` request type
-5. Accept URLs passed on through either the request URL itself, in the payload, or headers
-6. Have filtering for malicious and/or phishing websites
-
-Fundamentally, all APIs need to:
-1. Allow a URL to be passed on in the request
-2. Return with whether that URL should be blocked
-
-How it happens is up to the framework of your API.
-
-***
+1. Have no global rate limit for requests (rate limiting per IP is allowed)
+2. Require either no API key or a public, hard-coded API key to use
+3. Allow a URL to be passed on in the request made by the user
+4. Have filtering for malicious and/or phishing websites
 
 ### Examples
 
@@ -26,7 +24,7 @@ Example of a request payload from Osprey:
 
 ```json
 {
-  "url": "https://google.com",
+  "url": "https://example.com",
   "license": "8f636fd0-79a0-4e89-8c04-97a84235fb2c"
 }
 ```
@@ -164,18 +162,11 @@ Ideal responses must include either:
 Osprey requires your DNS servers to:
 1. Use [Anycast technology](https://cloudflare.com/learning/cdn/glossary/anycast-network) for your servers
 2. Support requests made using [DoH](https://en.wikipedia.org/wiki/DNS_over_HTTPS) (DNS over HTTPS)
-3. Respond to either the `application/dns-message` or `application/dns-json` request types
-4. Accept URLs passed on through either the `dns` or `name` parameters
-5. Have filtering for malicious and/or phishing websites
-6. Avoid blocking links to advertisements or trackers
-
-Fundamentally, all DNS servers need to:
-1. Allow a URL to be passed on in the request
-2. Return with whether that URL should be blocked
-
-How it happens is up to the framework of your DNS server.
-
-***
+3. Have no global rate limit for requests (rate limiting per IP is allowed)
+4. Require either no API key or a public, hard-coded API key to use
+5. Allow a URL to be passed on in the request made by the user
+6. Have filtering for malicious and/or phishing websites
+7. Avoid blocking links to advertisements or trackers
 
 ### Examples
 
