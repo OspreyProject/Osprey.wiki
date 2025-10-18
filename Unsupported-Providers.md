@@ -37,7 +37,6 @@ This is the list of providers that absolutely will **not** be added:
 * [OISD](https://oisd.nl)
 * [OpenBLD](https://openbld.net)
 * [OpenDNS](https://opendns.com)
-* [OpenPhish](https://openphish.com)
 * [PhishTank](https://phishtank.org)
 * [RabbitDNS](https://rabbitdns.org)
 * [RemindSecure Anti-Phishing](https://chromewebstore.google.com/detail/remindsecure-anti-phishin/efgndglekfjaibjjfhinljllmfloneeh)
