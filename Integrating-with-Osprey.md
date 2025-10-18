@@ -257,22 +257,24 @@ async function checkUrlWithQuad9(settings) {
 
         const filteringData = new Uint8Array(await filteringResponse.arrayBuffer());
         const nonFilteringData = await nonFilteringResponse.json();
+        const {Status, Answer} = nonFilteringData;
 
-        // If the non-filtering domain returns NOERROR...
-        if (nonFilteringData.Status === 0 &&
-            nonFilteringData.Answer &&
-            nonFilteringData.Answer.length > 0) {
-
-            // And the data matches this specific pattern, it's blocked.
-            if (filteringData[3] === 3) {
-                console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
-                CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
-                callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
-                return;
-            }
+        // Returns early if the domain is offline
+        if (!(Status === 0 && Answer && Answer.length > 0)) {
+            console.warn(`[${shortName}] Returned early: domain offline`);
+            callback(new ProtectionResult(urlString, ProtectionResult.ResultType.FAILED, origin));
+            return;
         }
 
-        // Otherwise, the domain is either invalid or not blocked.
+        // If the data matches this specific pattern, it's blocked
+        if (filteringData.length >= 4 && filteringData[3] === 3) {
+            console.debug(`[${shortName}] Added URL to blocked cache: ${urlString}`);
+            CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
+            callback(new ProtectionResult(urlString, ProtectionResult.ResultType.MALICIOUS, origin));
+            return;
+        }
+
+        // Otherwise, the domain is either invalid or not blocked
         console.debug(`[${shortName}] Added URL to allowed cache: ${url}`);
         CacheManager.addUrlToAllowedCache(urlObject, cacheName);
         callback(new ProtectionResult(url, ProtectionResult.ResultType.ALLOWED, origin));
@@ -290,7 +292,7 @@ async function checkUrlWithQuad9(settings) {
 You can convey a blocked response by either:
 1. Modifying the domain's TTL
 2. Modifying the domain's status code
-3. If using dns-json, see the cloud API guidelines
+3. If using `dns-json`, see the cloud API guidelines
 
 ### Response Examples
 
