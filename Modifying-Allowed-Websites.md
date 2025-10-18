@@ -5,7 +5,7 @@ If you accidentally clicked 'Continue anyway' or 'Temporarily allow this website
 1. Right-click Osprey's icon in your extension toolbar.
 2. Click the `Clear list of allowed websites` setting in the context menu.
 
-## Modifying The List (Advanced)
+## Modifying The List (Not Recommended)
 
 If you want to modify the list directly in the extension's local storage cache, here's how:
 
