@@ -61,7 +61,7 @@ If you're installing Osprey on a locked-down computer and want to disable certai
             "LockProtectionOptions": true/false,
             "DisableClearAllowedWebsites": true/false,
             "IgnoreFrameNavigation": true/false,
-            "CacheExpirationSeconds": 60 - 2592000 (default is 86400),
+            "CacheExpirationSeconds": 60 - 2592000 (default is 604800),
             "AdGuardSecurityEnabled": true/false,
             "AdGuardFamilyEnabled": true/false,
             "AlphaMountainEnabled": true/false,
