@@ -1,4 +1,4 @@
-## Report a Website
+## Report Website as Malicious
 If you think the website you're on is malicious and isn't detected, report it to our providers below:
 
 * [Report website to AdGuard](mailto:support@adguard.com?subject=False%20Negative&body=Hello%2C%0A%0AI%20would%20like%20to%20report%20a%20false%20negative.%0A%0AURL%3A%20%3CREPLACE%20ME%3E%0A%0AThis%20website%20is%20not%20blocked%20by%20your%20filters.%0AI%20believe%20this%20website%20is%20malicious.%0A%0ASent%20with%20Osprey%3A%20Browser%20Protection%0AWebsite%3A%20https%3A%2F%2Fosprey.ac)
