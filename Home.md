@@ -8,11 +8,12 @@ Check these pages before asking a question. Your answer might be in here!
 * [Integrating with Osprey](https://github.com/Foulest/Osprey/wiki/Integrating-with-Osprey)
 * [Modifying Allowed Websites](https://github.com/Foulest/Osprey/wiki/Modifying-Allowed-Websites)
 * [Osprey vs. Other Products](https://github.com/Foulest/Osprey/wiki/Osprey-vs.-Other-Products)
+* [Report Website as Malicious](https://github.com/Foulest/Osprey/wiki/Report-Website-as-Malicious)
 * [Restore Default Settings](https://github.com/Foulest/Osprey/wiki/Restore-Default-Settings)
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
 * [Toggling Notifications](https://github.com/Foulest/Osprey/wiki/Toggling-Notifications)
-* [Unsupported Providers](https://github.com/Foulest/Osprey/wiki/Unsupported-Providers)
 * [URL Lookup Privacy](https://github.com/Foulest/Osprey/wiki/URL-Lookup-Privacy)
+* [Unsupported Providers](https://github.com/Foulest/Osprey/wiki/Unsupported-Providers)
 
 ### Frequently Asked Questions
 
