@@ -11,4 +11,4 @@ If you think the website you're on is malicious and isn't detected, report it to
 * [Report website to DNS4EU](https://www.joindns4.eu/for-public#form)
 * [Report website to Quad9](https://quad9.net/support/contact)
 
-> **Note:** Replace the `<REPLACE ME>` text with the URL you want to report. It should be copied to your clipboard. If not, re-check and copy it.
+> **Note:** Replace the `<REPLACE ME>` text with the URL you want to report. It should be copied to your clipboard.
