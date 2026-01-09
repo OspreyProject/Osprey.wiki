@@ -10,6 +10,12 @@ Here's how lookups work:
 3. Your API responds with info about the URL (categories, threat score, etc.)
 4. Osprey reads this and puts up the block page for that URL
 
+## Architecture Diagram
+
+Attached is a diagram of how Osprey's background architecture functions in a real-time scenario.
+
+![Osprey Diagram](https://i.imgur.com/YbEbsCi.png)
+
 ## Cloud APIs
 
 Osprey requires your API to:
