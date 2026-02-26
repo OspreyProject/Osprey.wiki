@@ -166,13 +166,12 @@ Ideal responses must include either:
 ## DNS Servers
 
 Osprey requires your DNS servers to:
-1. Use [Anycast technology](https://cloudflare.com/learning/cdn/glossary/anycast-network) for your servers
-2. Support requests made using [DoH](https://en.wikipedia.org/wiki/DNS_over_HTTPS) (DNS over HTTPS)
-3. Have no global rate limit for requests (rate limiting per IP is allowed)
-4. Require either no API key or a public, hard-coded API key to use
-5. Allow a URL to be passed on in the request made by the user
-6. Have filtering for malicious and/or phishing websites
-7. Avoid blocking links to advertisements or trackers
+1. Support requests made using [DoH](https://en.wikipedia.org/wiki/DNS_over_HTTPS) (DNS over HTTPS)
+2. Have no global rate limit for requests (rate limiting per IP is allowed)
+3. Require either no API key or a public, hard-coded API key to use
+4. Allow a URL to be passed on in the request made by the user
+5. Have filtering for malicious and/or phishing websites
+6. Avoid blocking links to advertisements or trackers
 
 ### Examples
 
@@ -230,11 +229,6 @@ async function checkUrlWithQuad9(settings) {
     // Adds the URL to the processing cache to prevent duplicate requests
     CacheManager.addUrlToProcessingCache(urlObject, cacheName, tabId);
 
-    // Adds a small delay for non-partnered providers
-    if (!Settings.allPartnersDisabled(settings)) {
-        await new Promise(resolve => setTimeout(resolve, nonPartnerDelay));
-    }
-
     const filteringURL = `https://dns.quad9.net/dns-query?dns=${encodedDNSQuery}`;
 
     try {
@@ -258,6 +252,14 @@ async function checkUrlWithQuad9(settings) {
         if (!filteringResponse.ok || !nonFilteringResponse.ok) {
             console.warn(`[${shortName}] Returned early: ${filteringResponse.status}`);
             callback(new ProtectionResult(url, ProtectionResult.ResultType.FAILED, origin));
+            return;
+        }
+
+        // Return early if the Content-Type is not what we expect
+        if (!Validate.hasValidContentType(filteringResponse, 'application/dns-message') ||
+            !Validate.hasValidContentType(nonFilteringResponse, 'application/dns-json')) {
+            console.warn(`[${shortName}] Unexpected Content-Type: ${filteringResponse.headers.get('Content-Type')}, ${nonFilteringResponse.headers.get('Content-Type')}`);
+            callback(new ProtectionResult(urlString, ProtectionResult.ResultType.FAILED, origin));
             return;
         }
 
@@ -295,16 +297,14 @@ async function checkUrlWithQuad9(settings) {
 
 ### Responses
 
-You can convey a blocked response by either:
-1. Modifying the domain's TTL
-2. Modifying the domain's status code
-3. If using `dns-json`, see the cloud API guidelines
+Osprey can fully parse any property of a DNS message. Whatever you do, we'll adapt!
 
 ### Response Examples
 
-Modifying the TTL:
+Changing the CNAME:
 ```js
-if (filteringDataString.endsWith("180,0,0,9,58,128")) {
+if (answer.type === DNSMessage.RRType.CNAME && typeof answer.rdata === "string" &&
+    DNSMessage.normalizeName(answer.rdata) === "landingpage.ph.rpz.switch.ch") {
     console.debug(`[${shortName}] Added URL to blocked cache: ${url}`);
     CacheManager.addUrlToBlockedCache(urlObject, cacheName, ProtectionResult.ResultType.MALICIOUS);
     callback(new ProtectionResult(url, ProtectionResult.ResultType.MALICIOUS, origin));
