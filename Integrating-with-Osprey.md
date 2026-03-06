@@ -3,7 +3,7 @@
 We host our own proxy server in Frankfurt, DE that automatically rate-limits and forwards lookup requests to your API.
 
 Osprey requires your API to:
-1. Not have a rate limit (we do that automatically per-IP)
+1. Not have a strict rate limit (we do that automatically per-IP)
 2. Have filtering for malicious and/or phishing websites
 3. Process URLs submitted by Osprey's proxy server as it receives them
 4. Respond with verdicts about the safety of the URLs it recieves
