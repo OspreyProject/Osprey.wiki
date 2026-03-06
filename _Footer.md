@@ -1,0 +1,1 @@
+For support or queries, please open an issue in the [Issues section](https://github.com/OspreyProject/Osprey/issues).
