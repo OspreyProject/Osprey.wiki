@@ -5,8 +5,7 @@ We host our own proxy server in Frankfurt, DE that automatically rate-limits and
 Osprey requires your API to:
 1. Support at least 100,000 requests/min from Osprey's proxy server
 2. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
-3. Accept URLs via a REST API and respond synchronously
-4. Return responses in JSON format with a verdict per URL
+3. Respond synchronously over HTTPS with a JSON verdict per URL
 
 Our proxy server takes in URLs like so using `application/json`:
 
