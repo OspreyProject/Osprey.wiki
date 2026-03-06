@@ -38,5 +38,3 @@ A: You likely haven't set a default mailto: provider in your browser! You can vi
 **Q: How can I see which other providers have blocked a page on the warning page?**
 
 A: Hovering over the "(and X others)" text with your cursor should display them.
-
----
