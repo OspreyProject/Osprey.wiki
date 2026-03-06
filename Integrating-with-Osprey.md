@@ -3,10 +3,10 @@
 We host our own proxy server in Frankfurt, DE that automatically rate-limits and forwards lookup requests to your API.
 
 Osprey requires your API to:
-1. Have a rate limit that supports up to 600 requests/min per IP
-2. Have filtering for malicious and/or phishing websites
-3. Process URLs submitted by Osprey's proxy server as it receives them
-4. Respond with verdicts about the safety of the URLs it recieves
+1. Support at least 100,000 requests/min from Osprey's proxy server
+2. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
+3. Accept URLs via a REST API and respond synchronously
+4. Return responses in JSON format with a verdict per URL
 
 Our proxy server takes in URLs like so using `application/json`:
 
@@ -14,7 +14,7 @@ Our proxy server takes in URLs like so using `application/json`:
 {"url": "https://example.com"}
 ```
 
-It then validates each request, makes a POST/GET request to your API, validates the response, and sends it back to the user. No authentication keys are exposed, no logs are stored, and no user IP addresses are exposed. Everything comes from one endpoint in Germany at https://api.osprey.ac. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
+It then validates each request, makes a POST/GET request to your API, validates the response, and sends it back to the user. No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Everything comes from one endpoint in Germany at https://api.osprey.ac. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
 
 ***
 
