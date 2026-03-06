@@ -4,16 +4,14 @@ Check these pages before asking a question. Your answer might be in here!
 
 ### Table of Contents
 * [Accessing Developer Builds](https://github.com/Foulest/Osprey/wiki/Accessing-Developer-Builds)
-* [Ignoring Frame Navigation](https://github.com/Foulest/Osprey/wiki/Ignoring-Frame-Navigation)
 * [Integrating with Osprey](https://github.com/Foulest/Osprey/wiki/Integrating-with-Osprey)
 * [Modifying Allowed Websites](https://github.com/Foulest/Osprey/wiki/Modifying-Allowed-Websites)
 * [Osprey vs. Other Products](https://github.com/Foulest/Osprey/wiki/Osprey-vs.-Other-Products)
 * [Report Website as Malicious](https://github.com/Foulest/Osprey/wiki/Report-Website-as-Malicious)
-* [Restore Default Settings](https://github.com/Foulest/Osprey/wiki/Restore-Default-Settings)
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
-* [Toggling Notifications](https://github.com/Foulest/Osprey/wiki/Toggling-Notifications)
 * [URL Lookup Privacy](https://github.com/Foulest/Osprey/wiki/URL-Lookup-Privacy)
 * [Unsupported Providers](https://github.com/Foulest/Osprey/wiki/Unsupported-Providers)
+* [Using the Context Menu](https://github.com/OspreyProject/Osprey/wiki/Using-the-Context-Menu)
 
 ### Frequently Asked Questions
 
