@@ -3,7 +3,7 @@
 We host our own proxy server in Frankfurt, DE that automatically rate-limits and forwards lookup requests to your API.
 
 Osprey requires your API to:
-1. Support at least 3,000 req/sec and 200,000 req/min from Osprey's proxy server
+1. Support at least 1,000 req/sec and 60,000 req/min from Osprey's proxy server
 2. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
 3. Respond synchronously over HTTPS with a JSON verdict per URL
 
