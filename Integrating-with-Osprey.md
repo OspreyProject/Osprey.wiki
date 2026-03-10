@@ -1,19 +1,21 @@
 ## REST APIs
 
-We host our own proxy server in Frankfurt, DE that automatically rate-limits and forwards lookup requests to your API.
+We host our own proxy server at https://api.osprey.ac that forwards Osprey's lookup requests to your API.
 
 Osprey requires your API to:
 1. Support at least 100 req/sec and 6,000 req/min from Osprey's proxy server
 2. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
 3. Respond synchronously over HTTPS with a JSON verdict per URL
 
-Our proxy server takes in URLs like so using `application/json`:
+Our proxy server takes in URLs from clients running Osprey like so using `application/json`:
 
 ```json
 {"url": "https://example.com"}
 ```
 
-It then validates each request, makes a POST/GET request to your API, validates the response, and sends it back to the user. No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Everything comes from one endpoint in New York, NY at https://api.osprey.ac. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
+It then hashes and caches the client's IP address, applies IP-level rate-limits, parses and validates the request, and normalizes the URL. If everything checks out, the proxy server makes a POST/GET request to your API, validates the response it receives, and sends your API's JSON response back to the client, where Osprey can parse the results.
+
+No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Every request to your API comes from our VPS's IP address in New York, NY. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
 
 ***
 
