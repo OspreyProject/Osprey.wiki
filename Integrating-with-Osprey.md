@@ -13,7 +13,7 @@ Our proxy server takes in URLs like so using `application/json`:
 {"url": "https://example.com"}
 ```
 
-It then validates each request, makes a POST/GET request to your API, validates the response, and sends it back to the user. No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Everything comes from one endpoint in Germany at https://api.osprey.ac. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
+It then validates each request, makes a POST/GET request to your API, validates the response, and sends it back to the user. No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Everything comes from one endpoint in New York, NY at https://api.osprey.ac. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
 
 ***
 
