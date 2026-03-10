@@ -26,7 +26,7 @@ Unlike querying REST APIs, DNS queries are made by the user themselves.
 Osprey requires your DNS servers to:
 1. Support requests made using [DoH](https://en.wikipedia.org/wiki/DNS_over_HTTPS) (DNS over HTTPS)
 2. Have no global rate limit for requests (rate limiting per IP is allowed)
-3. Require either no API key or a public, hard-coded API key to use
+3. Require either no API key (or it can be run through the proxy server)
 4. Allow a URL to be passed on in the request made by the user
 5. Have filtering for malicious and/or phishing websites
 6. Avoid blocking links to advertisements or trackers
