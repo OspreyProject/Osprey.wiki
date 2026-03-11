@@ -3,7 +3,7 @@
 We host our own proxy server at https://api.osprey.ac that forwards Osprey's lookup requests to your API.
 
 Osprey requires your API to:
-1. Support at least 100 req/sec and 6,000 req/min from Osprey's proxy server
+1. Support at least 10 req/sec and 600 req/min from Osprey's proxy server
 2. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
 3. Respond synchronously over HTTPS with a JSON verdict per URL
 
