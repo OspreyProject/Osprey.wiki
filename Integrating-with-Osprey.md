@@ -16,7 +16,7 @@ Our proxy server takes in URLs from clients running Osprey like so using `applic
 
 It then hashes and caches the client's IP address, applies IP-level rate-limits, parses and validates the request, and normalizes the URL. If everything checks out, the proxy server makes a POST/GET request to your API, validates the response it receives, and sends your API's JSON response back to the client, where Osprey can parse the results.
 
-No authentication keys are displayed, no logs are stored, and no user IP addresses are sent. Keep in mind that every request to your API comes from our VPS's IP address in New York, NY, so keep that in mind for your API's rate-limiting framework. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
+No authentication keys are displayed, no logs are stored, and no user IP addresses are sent to your API. Every request to your API comes from our VPS's IP address in New York, NY, so keep that in mind for your API's rate-limiting framework. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
 
 ***
 
