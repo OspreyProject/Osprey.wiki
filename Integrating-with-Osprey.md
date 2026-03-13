@@ -3,8 +3,8 @@
 We host our own proxy server at https://api.osprey.ac that forwards Osprey's lookup requests to your API.
 
 Osprey requires your API to:
-1. Support at least 30 req/sec (peak burst) from Osprey's proxy server
-2. Support at least 1,140 req/min ([greedy refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#greedy-long-java.time.Duration-)) OR 600 req/min ([intervally refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#intervally-long-java.time.Duration-)) from Osprey's proxy server
+1. Support at least 40 req/sec (peak burst) from Osprey's proxy server
+2. Support at least 1,980 req/min ([greedy refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#greedy-long-java.time.Duration-)) OR 600 req/min ([intervally refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#intervally-long-java.time.Duration-)) from Osprey's proxy server
 3. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
 4. Respond synchronously over HTTPS with a JSON verdict per URL
 
