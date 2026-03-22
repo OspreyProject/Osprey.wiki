@@ -1,12 +1,4 @@
-## REST APIs
-
-We host our own proxy server at https://api.osprey.ac that forwards Osprey's lookup requests to your API.
-
-Osprey requires your API to:
-1. Support at least 40 req/sec (peak burst) from Osprey's proxy server
-2. Support at least 1,980 req/min ([greedy refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#greedy-long-java.time.Duration-)) OR 600 req/min ([intervally refill](https://javadoc.io/doc/com.github.vladimir-bukhtoyarov/bucket4j-core/4.10.0/io/github/bucket4j/Refill.html#intervally-long-java.time.Duration-)) from Osprey's proxy server
-3. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
-4. Respond synchronously over HTTPS with a JSON verdict per URL
+We host our own proxy server at https://api.osprey.ac that forwards Osprey's lookup requests to your endpoint. The proxy server can also automatically download, update, and query lookup requests against a local threat intelligence feed, if needed.
 
 Our proxy server takes in URLs from clients running Osprey like so using `application/json`:
 
@@ -14,22 +6,29 @@ Our proxy server takes in URLs from clients running Osprey like so using `applic
 {"url": "https://example.com"}
 ```
 
-It then hashes and caches the client's IP address, applies IP-level rate-limits, parses and validates the request, and normalizes the URL. If everything checks out, the proxy server makes a POST/GET request to your API, validates the response it receives, and sends your API's JSON response back to the client, where Osprey can parse the results.
+It then applies IP-level rate-limits, parses and validates the request, and normalizes the URL. If everything checks out, the proxy server makes a request to your endpoint, validates the response it receives, and returns a normalized `application/json` output that the Osprey client can read, which looks like this:
 
-No authentication keys are displayed, no logs are stored, and no user IP addresses are sent to your API. Every request to your API comes from our VPS's IP address in New York, NY, so keep that in mind for your API's rate-limiting framework. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
+```json
+{"result": "malicious"}
+```
 
-***
+No authentication keys are displayed, no logs are written to disk, and no user IP addresses are sent to your endpoint. Every request to your endpoint comes from our VPS in New York, NY, so keep that in mind for your endpoint's rate-limiting framework. Source code for our proxy server [can be found here](https://github.com/OspreyProject/OspreyProxy).
 
-## DNS Servers
+## Requirements
 
-Unlike querying REST APIs, DNS queries are made by the user themselves.
+Osprey requires your API or DNS server to:
+1. Support at least 40 req/sec (peak burst) from Osprey's proxy server
+2. Support at least 2,000 req/min sustained from Osprey's proxy server
+3. Provide verdicts on the safety of URLs (malicious, phishing, etc.)
+4. Respond synchronously over HTTPS with a verdict per URL
+5. Avoid blocking links to advertisements or trackers
 
-Osprey requires your DNS servers to:
-1. Support requests made using [DoH](https://en.wikipedia.org/wiki/DNS_over_HTTPS) (DNS over HTTPS)
-2. Have no global rate limit for requests (rate limiting per IP is allowed)
-3. Require either no API key (or it can be run through the proxy server)
-4. Allow a URL to be passed on in the request made by the user
-5. Have filtering for malicious and/or phishing websites
-6. Avoid blocking links to advertisements or trackers
+We support the following formats:
+- `application/json`
+- `dns/json`
+- `dns/message`
 
-Osprey can handle any response format that your DNS server uses to block pages.
+For local filtering lists, we support the following formats:
+
+- `text` (including hosts file format)
+- `json`
