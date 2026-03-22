@@ -9,7 +9,6 @@ Check these pages before asking a question. Your answer might be in here!
 * [Osprey vs. Other Products](https://github.com/Foulest/Osprey/wiki/Osprey-vs.-Other-Products)
 * [Report Website as Malicious](https://github.com/Foulest/Osprey/wiki/Report-Website-as-Malicious)
 * [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
-* [URL Lookup Privacy](https://github.com/Foulest/Osprey/wiki/URL-Lookup-Privacy)
 * [Unsupported Providers](https://github.com/Foulest/Osprey/wiki/Unsupported-Providers)
 * [Using the Context Menu](https://github.com/OspreyProject/Osprey/wiki/Using-the-Context-Menu)
 
