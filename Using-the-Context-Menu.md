@@ -4,15 +4,7 @@ You can open Osprey's context menu by right-clicking Osprey's icon in your exten
 
 It should look something like this:
 
-![Context Menu Image](https://i.imgur.com/HL17Slp.png)
-
-***
-
-### Enable notifications
-
-When a user visits a blocked website, Osprey has the option to display system notifications with details. This is disabled by default.
-
-If you want to toggle this on or off, click the `Enable notifications` button.
+![Context Menu Image](https://i.imgur.com/tvlGzr1.png)
 
 ***
 
@@ -30,16 +22,10 @@ Osprey stores a local list of every website a provider has seen to reduce duplic
 
 If you want to clear this list, click the `Clear list of allowed websites` button.
 
-### Report website as malicious
-
-This Wiki has a page dedicated to reporting websites as malicious, if a website isn't blocked and you want to take action.
-
-If you want to open this webpage, click the `Report website as malicious` button.
-
 ***
 
-### Restore default settings
+### Report website as malicious
 
-Osprey periodically updates its default settings with the updates it receives.
+This button opens the [Phish.Report analysis](https://phish.report/analysis) page, where you can take direct action against malicious links that aren't blocked.
 
-If you want to restore default settings, click the `Restore default settings` button.
+If you want to open this webpage, click the `Report website as malicious` button.
