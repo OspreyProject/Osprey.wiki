@@ -7,7 +7,7 @@ Check these pages before asking a question. Your answer might be in here!
 * [Integrating with Osprey](https://github.com/Foulest/Osprey/wiki/Integrating-with-Osprey)
 * [Modifying Allowed Websites](https://github.com/Foulest/Osprey/wiki/Modifying-Allowed-Websites)
 * [Osprey vs. Other Products](https://github.com/Foulest/Osprey/wiki/Osprey-vs.-Other-Products)
-* [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies)
+* [Setting Up System Policies](https://github.com/Foulest/Osprey/wiki/Setting-Up-System-Policies) (unfinished)
 * [Using the Context Menu](https://github.com/OspreyProject/Osprey/wiki/Using-the-Context-Menu)
 
 ### Frequently Asked Questions
