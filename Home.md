@@ -17,7 +17,7 @@ Check these pages before asking a question. Your answer might be in here!
 
 **Q: What do I do when I get a false positive?**
 
-A: Use the 'Report this website as safe' button and click either 'Continue anyway' or 'Always ignore this website'.
+A: Click either 'Continue anyway' or 'Always ignore this website'. You can also report the website so that the false positive gets fixed by clicking the 'Report as false positive' button.
 
 ---
 
