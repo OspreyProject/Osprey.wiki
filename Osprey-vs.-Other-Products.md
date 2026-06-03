@@ -8,7 +8,7 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 
 | Product Name | No Accounts | No Privacy Concerns | No Slowdowns | On All Browsers | Multiple Languages | >80% on OpenPhish |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [**Osprey: Browser Protection**](https://osprey.ac) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ✅ | ✅ (30 languages) | ✅ (99% block rate) |
+| [**Osprey: Browser Protection**](https://osprey.ac) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ✅ | ✅ (31 languages) | ✅ (99% block rate) |
 | [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ (33% slower page load) | ✅ | ✅ (21 languages) | ❌ (66% block rate) |
 | [WOT: Website Security & Safety Checker](https://mywot.com/browser-safe-browsing) | ✅ | ❌ (shares personal data with third-parties, opt-out by default) | ✅ (no page load impact) | ✅ | ✅ (21 languages) | ❌ (6% block rate) |
 | [Guardio Protection](https://guard.io) | ❌ (requires account; free trial optional) | ❌ (shares personal data with third-parties, opt-out by default) | ❌ (19% slower page load) | ❌ (Not on Firefox) | ❌ | ✅ (97% block rate) |
