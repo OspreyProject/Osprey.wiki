@@ -6,21 +6,21 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 > 
 > Certain extensions were skipped due to either low user counts, not being functional, or only being "free" with a mandatory free trial.
 
-| Product Name | No Accounts | No Privacy Concerns | No Slowdowns | On All Browsers | Multiple Languages | >80% on OpenPhish |
+| Product Name | No Accounts | No Privacy Concerns | No Slowdowns | On All Browsers | Multiple Languages | >90% on OpenPhish |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [**Osprey: Browser Protection**](https://osprey.ac) | ✅ | ✅ (privacy concerns are minimal) | ✅ | ✅ | ✅ (31 languages) | ✅ (100% block rate) |
-| [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (21 languages) | ✅ (85.3% block rate) |
+| [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (21 languages) | ❌ (85.3% block rate) |
 | [WOT: Website Security & Safety Checker](https://mywot.com/browser-safe-browsing) | ✅ | ❌ (shares personal data with third-parties, opt-out by default) | ✅ | ✅ | ✅ (21 languages) | ❌ (1.0% block rate) |
 | [Guardio Protection](https://guard.io) | ❌ (requires account; free trial optional) | ❌ (shares personal data with third-parties, opt-out by default) | ❌ | ❌ (Not on Firefox) | ❌ | ✅ (93.0% block rate) |
 | [Netcraft Extension](https://netcraft.com/resources/apps-and-extensions/browser-extension) | ✅ | 🟨 (collects personally identifiable information, user activity; doesn't sell or share your data) | ✅ | ✅ | ❌ | ❌ (79.0% block rate) |
 | [SpyHunter Web Security](https://enigmasoftware.com/products/spyhunter-web-security) | ✅ | ❌ (shares personal data with third-parties, opt-out by default; indefinite data retention) | ✅ | ✅ | ❌ | ❌ (1.6% block rate) |
 | [SafeToOpen Online Security](https://safetoopen.com/en/products/browser-security) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (21 languages) | ✅ (97.3% block rate) |
 | [Malwarebytes Browser Guard](https://malwarebytes.com/browserguard) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (10 languages) | ✅ (93.3% block rate) |
-| [Avast Online Security & Privacy](https://avast.com/en-us/avast-online-security) | ✅ | 🟨 (collects user activity; doesn't sell or share your data) | ✅ (no page load impact) | 🟨 (Firefox extension is marked as EOL) | ❌ | ✅ (82% block rate) |
-| [Symantec Browser Protection](https://chromewebstore.google.com/u/0/detail/symantec-browser-protecti/hielpjjagjimpgppnopiibaefhfpbpfn) | ✅ | ❌ (collects user activity; shares personal data with third-parties, opt-out by default) | ✅ (no page load impact) | ❌ (Not on Firefox) | ❌ | ✅ (82% block rate) |
-| [PIXM Phishing Protection](https://chromewebstore.google.com/detail/pixm-phishing-protection/flomofhkchlalfciiibgbfcpolhmglai) | ✅ | 🟨 (collects your email address; doesn't sell or share your data) | ✅ (no page load impact) | ✅ | ❌ | ✅ (95% block rate) |
-| [Microsoft Defender Browser Protection](https://browserprotection.microsoft.com/learn.html) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ❌ (Not on Firefox) | ❌ | ❌ (47% block rate) |
-| [Avira Browser Safety](https://avira.com/en/avira-browser-safety) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ✅ | ✅ (13 languages) | ✅ (94% block rate) |
-| [Emsisoft Browser Security](https://emsisoft.com/en/help/1974/emsisoft-browser-security) | ✅ | ✅ (privacy concerns are minimal) | ✅ (no page load impact) | ✅ | ✅ (5 languages) | ❌ (77.6% block rate) |
-| [Norton Safe Search Enhanced](https://chromewebstore.google.com/detail/norton-safe-search-enhanc/eoigllimhcllmhedfbmahegmoakcdakd) | ✅ | ❌ (changes your default search engine; collects user activity; shares personal data with third-parties, opt-out by default) | ✅ (no page load impact) | ✅ | ✅ (24 languages) | ❌ (25% block rate) |
-| [McAfee WebAdvisor](https://www.mcafee.com/en-us/safe-browser/mcafee-webadvisor.html) | ✅ | ❌ (shares personal data with third-parties, opt-out by default) | ✅ (no page load impact) | ✅ | ✅ (26 languages) | ✅ (97% block rate) |
+| [Avast Online Security & Privacy](https://avast.com/en-us/avast-online-security) | ✅ | 🟨 (collects user activity; doesn't sell or share your data) | ✅ | 🟨 (Firefox extension is marked as EOL) | ❌ | ❌ (87.6% block rate) |
+| [Symantec Browser Protection](https://chromewebstore.google.com/u/0/detail/symantec-browser-protecti/hielpjjagjimpgppnopiibaefhfpbpfn) | ✅ | ❌ (collects user activity; shares personal data with third-parties, opt-out by default) | ✅ | ❌ (Not on Firefox) | ❌ | ❌ (84.6% block rate) |
+| [PIXM Phishing Protection](https://chromewebstore.google.com/detail/pixm-phishing-protection/flomofhkchlalfciiibgbfcpolhmglai) | ✅ | 🟨 (collects your email address; doesn't sell or share your data) | ✅ | ✅ | ❌ | ✅ (95.6% block rate) |
+| [Microsoft Defender Browser Protection](https://browserprotection.microsoft.com/learn.html) | ✅ | ✅ (privacy concerns are minimal) | ✅ | ❌ (Not on Firefox) | ❌ | ❌ (66.7% block rate) |
+| [Avira Browser Safety](https://avira.com/en/avira-browser-safety) | ✅ | ✅ (privacy concerns are minimal) | ✅ | ✅ | ✅ (13 languages) | ✅ (94% block rate) TODO: RE-TEST |
+| [Emsisoft Browser Security](https://emsisoft.com/en/help/1974/emsisoft-browser-security) | ✅ | ✅ (privacy concerns are minimal) | ✅ | ✅ | ✅ (5 languages) | ❌ (77.6% block rate) |
+| [Norton Safe Search Enhanced](https://chromewebstore.google.com/detail/norton-safe-search-enhanc/eoigllimhcllmhedfbmahegmoakcdakd) | ✅ | ❌ (changes your default search engine; collects user activity; shares personal data with third-parties, opt-out by default) | ✅ | ✅ | ✅ (24 languages) | ❌ (25% block rate) TODO: RE-TEST |
+| [McAfee WebAdvisor](https://www.mcafee.com/en-us/safe-browser/mcafee-webadvisor.html) | ✅ | ❌ (shares personal data with third-parties, opt-out by default) | ✅ | ✅ | ✅ (26 languages) | ✅ (97% block rate) TODO: RE-TEST |
