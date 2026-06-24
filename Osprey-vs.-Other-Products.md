@@ -10,10 +10,8 @@ Curious about how Osprey stacks up against other free extensions? Check out this
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [**Osprey: Browser Protection**](https://osprey.ac) | ✅ | ✅ (privacy concerns are minimal) | ✅ | ✅ | ✅ (31 languages) | ✅ (100% block rate) |
 | [Bitdefender TrafficLight](http://trafficlight.bitdefender.com) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (21 languages) | ❌ (85.3% block rate) |
-| [WOT: Website Security & Safety Checker](https://mywot.com/browser-safe-browsing) | ✅ | ❌ (shares personal data with third-parties, opt-out by default) | ✅ | ✅ | ✅ (21 languages) | ❌ (1.0% block rate) |
 | [Guardio Protection](https://guard.io) | ❌ (requires account; free trial optional) | ❌ (shares personal data with third-parties, opt-out by default) | ❌ | ❌ (Not on Firefox) | ❌ | ✅ (93.0% block rate) |
 | [Netcraft Extension](https://netcraft.com/resources/apps-and-extensions/browser-extension) | ✅ | 🟨 (collects personally identifiable information, user activity; doesn't sell or share your data) | ✅ | ✅ | ❌ | ❌ (79.0% block rate) |
-| [SpyHunter Web Security](https://enigmasoftware.com/products/spyhunter-web-security) | ✅ | ❌ (shares personal data with third-parties, opt-out by default; indefinite data retention) | ✅ | ✅ | ❌ | ❌ (1.6% block rate) |
 | [SafeToOpen Online Security](https://safetoopen.com/en/products/browser-security) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (21 languages) | ✅ (97.3% block rate) |
 | [Malwarebytes Browser Guard](https://malwarebytes.com/browserguard) | ✅ | ✅ (privacy concerns are minimal) | ❌ | ✅ | ✅ (10 languages) | ✅ (93.3% block rate) |
 | [Avast Online Security & Privacy](https://avast.com/en-us/avast-online-security) | ✅ | 🟨 (collects user activity; doesn't sell or share your data) | ✅ | 🟨 (Firefox extension is marked as EOL) | ❌ | ❌ (87.6% block rate) |
