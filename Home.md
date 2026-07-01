@@ -18,6 +18,12 @@ A: Click either 'Continue anyway' or 'Always ignore this website'. You can also 
 
 ---
 
+**Q: Does Osprey block ads? Does it replace my ad blocker?**
+
+A: No, it doesn't! Osprey is complementary to ad-blockers like uBlock Origin and AdGuard.
+
+---
+
 **Q: Does enabling more protection options slow down browsing?**
 
 A: No, it doesn't! Osprey is asynchronous, meaning it doesn't hold your web pages while waiting for responses from the enabled protection option providers. It runs everything in the background, so you shouldn't notice any slowdowns.
